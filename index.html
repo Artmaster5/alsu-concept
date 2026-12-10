@@ -4,6 +4,15 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ALSU Печать на воде</title>
+<meta name="description" content="Корпоративная вода с вашим логотипом на этикетке в Алматы: для офисов, автосалонов, отелей и мероприятий.">
+<meta property="og:title" content="ALSU Печать на воде">
+<meta property="og:description" content="Корпоративная вода с вашим логотипом на этикетке: офисы, автосалоны, отели и мероприятия в Алматы.">
+<meta property="og:image" content="https://artmaster5.github.io/alsu-concept/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ALSU Печать на воде">
+<meta name="twitter:image" content="https://artmaster5.github.io/alsu-concept/og.png">
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&family=Golos+Text:wght@400;500;600;700&display=swap">
@@ -13,7 +22,7 @@
    PICTURE: the real ALSU 0.5 L bottle in 3D (mountain shoulders, twisted ribs, blue cap); only its label changes as you type.
    COLOUR and TYPE: white plus two blues taken from the bottle photo (#005CCA logo, #1580F0 stripe), dark-blue ink;
    Geologica for headings and numbers, Golos Text for reading (both cover all Kazakh letters).
-   LAYOUT: three tabs. Home: builder, prices, process with the real ALCØR bottle; «Таргет или ALSU»: budget comparison;
+   LAYOUT: three tabs. Home: builder, prices, process with the real ALCOR bottle; «Таргет или ALSU»: budget comparison;
    «О нас»: the team's own text. Partners, the lead form and contacts sit under every tab. A small bottle on the side
    empties as you scroll. */
 :root{color-scheme:light;--blue:#005CCA;--blue-d:#00469C;--sky:#1580F0;--ink:#0A2342;--ink2:#46607F;--ink3:#6F84A0;--line:#D8E4F2;--tint:#EEF4FC;
@@ -415,15 +424,83 @@ table.pk{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}
 .botw .go{margin-top:6px;min-height:40px}
 @media (max-width:980px){.botw{grid-template-columns:repeat(2,minmax(0,1fr))}.btx{grid-column:1/-1}}
 @media (max-width:420px){.botw{gap:18px 14px}.botw .go{font-size:14px;white-space:nowrap;gap:6px}.botw figcaption{font-size:14px}.botw figcaption b{font-size:16px}}
+
+/* ---- v14 ---- */
+.nogl{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;margin:0;padding:12px;text-align:center;background:var(--tint)}
+.nogl img{max-height:76%;max-width:70%;width:auto;height:auto;border-radius:12px;object-fit:contain}
+.nogl p{font-size:14px;color:var(--ink2)}
+.nodesign{margin:14px 0 0}
+.foot .logo img{height:auto!important;width:170px;max-width:70%}
+.foot span:nth-child(3){opacity:.95}
+.stp{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px 40px;align-items:stretch;margin-top:8px}
+.stp-list{display:flex;flex-direction:column;gap:10px}
+.stp-list button{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:16px 18px;border-radius:14px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font:600 17px/1.3 var(--f-b);cursor:pointer}
+.stp-list button:hover{border-color:var(--sky)}
+.stp-list button[aria-pressed=true]{border-color:var(--blue);background:var(--tint)}
+.stp-list .k{font:600 14px var(--f-b);color:var(--ink3);min-width:60px}
+.stp-pane{display:none;height:100%;border-radius:18px;background:var(--tint);padding:28px;position:relative}
+.stp-pane.on{display:block}
+.stp-n{font:600 64px/1 var(--f-h);color:var(--sky);letter-spacing:-.04em}
+.stp-pane h3{margin:12px 0 8px}
+.stp-pane p{color:var(--ink2)}
+.stp-ic{position:absolute;right:26px;bottom:24px;width:64px;height:64px;fill:none;stroke:var(--blue);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+@media (max-width:760px){.stp{grid-template-columns:minmax(0,1fr)}.stp-ic{width:48px;height:48px;right:18px;bottom:16px}}
+.cmp{width:100%;max-width:900px;margin:0 auto;border-collapse:collapse;text-align:center;font-size:16px}
+.cmp th,.cmp td{padding:16px 14px;border-bottom:1px solid var(--line);vertical-align:middle;color:var(--ink2)}
+.cmp thead th{font:700 18px var(--f-h);color:var(--ink);border-bottom:2px solid var(--line)}
+.cmp tbody th{font-weight:600;color:var(--ink)}
+.cmp .us{color:var(--blue);font-weight:600}
+.cmp-m{display:none}
+@media (max-width:600px){
+  .cmp-d{display:none}
+  .cmp-m{display:grid;gap:14px}
+  .cmp-card{border:1.5px solid var(--line);border-radius:16px;padding:18px;background:#fff}
+  .cmp-card.us{border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
+  .cmp-card h3{text-align:center;font:700 20px var(--f-h);margin-bottom:6px}
+  .cmp-card ul{list-style:none;margin:0;padding:0}
+  .cmp-card li{padding:10px 0;border-top:1px solid var(--line);text-align:center;color:var(--ink2);font-size:15px}
+  .cmp-card li b{display:block;color:var(--ink);font-size:14px}
+}
+.facts li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 14px;align-items:start}
+.fi{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--tint)}
+.fi svg{width:24px;height:24px;fill:none;stroke:var(--blue);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.facts li.rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.facts li.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.facts li.rv{transition:none;transform:none}}
+.team{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.team li{display:flex;align-items:center;gap:16px}
+.team li>div{min-width:0}
+.team li>div>span{display:block;color:var(--ink2);font-size:15px}
+.team .av{flex:none}
+@media (max-width:600px){.team{grid-template-columns:minmax(0,1fr)!important}}
+.partners h2{font:700 clamp(26px,3vw,34px)/1.15 var(--f-h);letter-spacing:-.02em;color:var(--ink)}
+.partners .lead{margin-top:10px}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.pc{display:flex;align-items:center;justify-content:center;min-height:116px;padding:14px;border:1px solid var(--line);border-radius:16px;background:#fff;text-align:center}
+.pc img{display:block;max-height:92px;max-width:100%;width:auto;height:auto}
+.pc span{font:700 20px/1.1 var(--f-h);color:var(--blue);letter-spacing:.02em}
+.pc span small{display:block;font:600 11px/1 var(--f-b);letter-spacing:.3em;margin-top:6px;color:var(--blue)}
+@media (max-width:600px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.expo{padding:26px 0;border-bottom:1px solid var(--line)}
+.expo p{max-width:70ch;font:600 18px/1.5 var(--f-b);color:var(--ink)}
+.sip{width:51px}
+.sip svg{width:51px;height:153px}
+.sipMl{font-size:14px}
+.sipF{right:66px;width:300px;font-size:16px}
+@media (max-width:1300px){.sip{right:10px;width:39px}.sip svg{width:39px;height:117px}.sipF{right:52px;width:260px}}
+@media (max-width:1100px){.sip{right:6px;width:36px}.sip svg{width:36px;height:108px}.sipMl{font-size:12px}.sipF{right:46px;width:240px}}
+
+.team img.av-ph{object-fit:cover;display:block;padding:0;border-radius:50%}
+.nodesign .btn{white-space:normal;max-width:100%;height:auto;min-height:44px;padding:10px 16px;text-align:center;line-height:1.3}
+.plan .pp{white-space:normal}
 </style>
 
-<div class="topbar"><div class="wrap tb"><span>Концепт · не официальный сайт ALSU</span>
-  <div class="lang" role="group" aria-label="Язык сайта"><button type="button" data-l="ru" aria-pressed="true">RU</button><button type="button" data-l="kk" aria-pressed="false">ҚАЗ</button><button type="button" data-l="en" aria-pressed="false">EN</button></div></div></div>
+
 
 <header class="hdr"><div class="wrap hd">
-  <a class="logo" href="#etiketka" aria-label="ALSU, главная"><img src="logo.png" alt="ALSU" width="128" height="30"></a>
+  <a class="logo" href="#etiketka" aria-label="ALSU, главная"><img src="logo-alsu.png" alt="ALSU" width="71" height="30"></a>
   <nav class="nav" aria-label="Разделы сайта">
-    <a href="#etiketka">Этикетка</a><a href="#ceny">Цены</a><a href="#process">Как работаем</a><a href="#sravnenie">Таргет или ALSU</a><a href="#o-nas">О нас</a><a href="#kontakty">Контакты</a>
+    <a href="#etiketka">Этикетка</a><a href="#ceny">Цены</a><a href="#process">Как работаем</a><a href="#sravnenie">Почему выбрать нас</a><a href="#o-nas">О нас</a><a href="#kontakty">Контакты</a>
   </nav>
   <a class="btn sm" id="hdrWa" href="https://wa.me/77027774250" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 20.4l1.3-3.8a8.6 8.6 0 1 1 3.1 3z"/><path fill="currentColor" stroke="none" d="M9.1 7.6c.3-.1.6 0 .7.3l.8 1.8c.1.3 0 .5-.1.7l-.6.7c.6 1.2 1.6 2.2 2.8 2.8l.7-.6c.2-.2.5-.2.7-.1l1.8.8c.3.1.4.4.3.7l-.3 1c-.2.6-.8 1-1.4.9-3.1-.4-5.7-3-6.1-6.1-.1-.6.3-1.2.9-1.4z"/></svg>Заявка</a>
 </div><div class="prog" aria-hidden="true"><i id="progBar"></i></div></header>
@@ -439,13 +516,11 @@ table.pk{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}
     <div class="stage" id="stage">
      <canvas id="gl" role="img" aria-label="Бутылка ALSU 0,5 л в 3D. Потяните, чтобы повернуть"></canvas>
      <div class="views" role="group" aria-label="Показать сторону бутылки"><button type="button" data-v="logo" aria-pressed="true">Логотипы</button><button type="button" data-v="info" aria-pressed="false">Состав и QR</button></div>
-     <p class="nogl" id="nogl" hidden>3D не запустился в этом окне. Ниже — развёртка этикетки.</p>
+     <div class="nogl" id="nogl" hidden><img src="bottle-alsu.jpg" alt="Бутылка ALSU 0,5 л" width="720" height="900"><p>3D не запустился в этом окне. Вот фото бутылки.</p></div>
      <p class="dropHint" id="dropHint" hidden>Отпустите, чтобы поставить логотип</p>
      <div class="sbot"><label><input type="checkbox" id="spin" checked>Вращать</label><span>Потяните бутылку, чтобы повернуть</span></div>
      <a class="hq" id="hq" href="https://wa.me/77027774250" target="_blank" rel="noopener"><canvas id="hqC" width="264" height="264" aria-hidden="true"></canvas><b>Живой QR-код</b>Наведите камеру телефона: откроется WhatsApp с готовым сообщением</a>
     </div>
-    <figure class="flat"><canvas id="flat" width="1280" height="256" role="img" aria-label="Развёртка этикетки"></canvas>
-     <figcaption class="zones"><span style="left:0;width:79%">Логотипы: от 1 до 3 компаний</span><span style="left:80.4%;width:18.4%">Состав и QR</span></figcaption></figure>
    </div>
 
    <form class="panel" id="panel" novalidate>
@@ -453,15 +528,7 @@ table.pk{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}
      <div class="seg" id="segN" role="group" aria-label="Сколько компаний на этикетке"><button type="button" data-n="1">1</button><button type="button" data-n="2">2</button><button type="button" data-n="3">3</button></div>
      <div id="coRows"></div>
      <p class="mini">Логотип лучше в PNG с прозрачным фоном. Его можно перетащить на бутылку или вставить из буфера обмена.</p>
-     <div class="ai">
-      <b>Логотипа или макета ещё нет?</b>
-      <p>Скопируйте задание и вставьте его в ChatGPT или другой ИИ. В нём размеры этикетки в миллиметрах и что где печатается. ИИ задаст вопросы о вашем бренде и поможет сделать логотип или всю этикетку в PNG, а вы загрузите её сюда.</p>
-      <div class="aiB"><button type="button" class="btn ghost sm" id="aiCopy"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>Скопировать задание для ИИ</button><button type="button" class="lnk" id="aiShow" aria-expanded="false" aria-controls="aiText">Показать текст</button></div>
-      <textarea id="aiText" readonly hidden aria-label="Задание для ИИ"></textarea>
-     </div>
-     <p class="mini"><span>Есть свой дизайн?</span><button type="button" class="lnk" id="artBtn">Загрузить готовую этикетку</button><button type="button" class="lnk" id="tplBtn">Скачать шаблон</button></p>
-     <input type="file" id="artFile" accept="image/*" hidden>
-     <p class="artOn" id="artOn" hidden>Готовая этикетка на бутылке. Состав и QR остаются на своём месте. <button type="button" class="lnk" id="artDel">Убрать</button></p>
+     <p class="nodesign"><a class="btn ghost sm" id="noDesignWa" href="https://wa.me/77027774250?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B9%D1%82%D0%B5%20%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%8D%D1%82%D0%B8%D0%BA%D0%B5%D1%82%D0%BA%D0%B8." target="_blank" rel="noopener">Нет дизайна? Напишите нам — разработаем бесплатно</a></p>
     </fieldset>
     <fieldset><legend>Фон этикетки</legend>
      <div class="sw" id="sw" role="group" aria-label="Фон этикетки">
@@ -477,12 +544,12 @@ table.pk{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}
      <input type="url" id="qrUrl" inputmode="url" autocomplete="url" placeholder="Ссылка для QR-кода" aria-label="Ссылка для QR-кода">
     </fieldset>
     <fieldset><legend>Бутылка, формат и тираж</legend>
-     <div class="seg" id="segBot" role="group" aria-label="Вид бутылки"><button type="button" data-bot="alsu">ALSU</button><button type="button" data-bot="vv">VV Water</button></div>
+     <div class="seg" id="segBot" role="group" aria-label="Вид бутылки"><button type="button" data-bot="alsu">Бутылка 1</button><button type="button" data-bot="vv">Бутылка 2</button></div>
      <div class="seg" id="segVol" role="group" aria-label="Объём бутылки"><button type="button" data-vol="05">0,5 л</button><button type="button" data-vol="1">1 л</button></div>
      <div class="seg" id="segFmt" role="group" aria-label="Формат"><button type="button" data-f="direct">Прямая поставка</button><button type="button" data-f="stand">Стенд или ивент</button></div>
-     <div class="seg" id="segQty" role="group" aria-label="Тираж"><button type="button" data-q="0">Меньше 1 008</button><button type="button" data-q="1008">1 008</button><button type="button" data-q="2016">2 016</button><button type="button" data-q="5040">5 040</button></div>
+     <div class="seg" id="segQty" role="group" aria-label="Тираж"><button type="button" data-q="0">До 1 008 — подберём из двух поставщиков</button><button type="button" data-q="1008">1 008</button><button type="button" data-q="2016">2 016</button><button type="button" data-q="5040">5 040</button></div>
     </fieldset>
-    <div class="acts"><button type="button" class="btn ghost sm" id="pngBtn"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Скачать макет PNG</button><button type="button" class="lnk" id="resetBtn">Сбросить</button></div>
+    <div class="acts"><button type="button" class="lnk" id="resetBtn">Сбросить</button></div>
     <p class="note">Этикетка 50 × 250 мм. Внизу всегда полоса ALSU, а состав и производитель печатаются на каждой бутылке на закреплённом месте. 3D показывает бутылку 0,5 л.</p>
     <div class="total"><div><span id="qtyTxt"></span><b id="sum"></b><small id="perCo" hidden></small></div>
      <a class="btn" id="cfgWa" href="https://wa.me/77027774250" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 20.4l1.3-3.8a8.6 8.6 0 1 1 3.1 3z"/><path fill="currentColor" stroke="none" d="M9.1 7.6c.3-.1.6 0 .7.3l.8 1.8c.1.3 0 .5-.1.7l-.6.7c.6 1.2 1.6 2.2 2.8 2.8l.7-.6c.2-.2.5-.2.7-.1l1.8.8c.3.1.4.4.3.7l-.3 1c-.2.6-.8 1-1.4.9-3.1-.4-5.7-3-6.1-6.1-.1-.6.3-1.2.9-1.4z"/></svg>WhatsApp</a></div>
@@ -492,34 +559,47 @@ table.pk{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}
 </section>
 
 <section class="band tint" id="ceny" data-nav="ceny" aria-labelledby="h-price"><div class="wrap">
- <div class="shead"><h2 id="h-price">Цена за бутылку</h2><p class="lead">Цена зависит от объёма бутылки и от того, как вода попадёт к людям. Бутылку и крышку не красим, меняется только этикетка.</p></div>
+ <div class="shead"><h2 id="h-price">Что мы предлагаем</h2><p class="lead">Цена зависит от объёма бутылки и от того, как вода попадёт к людям. Бутылку и крышку не красим, меняется только этикетка.</p></div>
  <div class="plans p3">
-  <div class="plan"><h3>Прямая поставка</h3><p class="pp">220 ₸ <small>0,5 л</small></p><p class="pp2">250 ₸ <small>1 л</small></p><p>Привозим партию к вам: в офис, автосалон, фитнес-клуб или отель.</p></div>
-  <div class="plan"><h3>Стенд или ивент</h3><p class="pp">250 ₸ <small>0,5 л</small></p><p class="pp2">300 ₸ <small>1 л</small></p><p>Раздача со стенда или поставка воды на мероприятие.</p></div>
-  <div class="plan hi"><h3>Общая этикетка</h3><p class="pp">84 000 ₸ <small>с компании</small></p><p>Этикетку делят три компании: 1 008 бутылок × 250 ₸ ÷ 3. Так даже небольшая компания получает заметный физический формат.</p></div>
+  <div class="plan"><h3>Прямая поставка</h3><p class="pp">220 ₸ <small>0,5 л</small></p><p class="pp2">250 ₸ <small>1 л</small></p><p>Привозим партию к вам: в офис, автосалон, фитнес-клуб или отель.</p></div>
+  <div class="plan"><h3>Стенд или ивент</h3><p class="pp">250 ₸ <small>0,5 л</small></p><p class="pp2">300 ₸ <small>1 л</small></p><p>Раздача со стенда или поставка воды на мероприятие.</p></div>
+  <div class="plan"><h3>Общая этикетка</h3><p class="pp">от 84 000 ₸ <small>с компании при 3 компаниях</small></p><p>Этикетку делят три компании: 1 008 бутылок × 250 ₸ ÷ 3. Так даже небольшая компания получает заметный физический формат.</p></div>
  </div>
- <p class="fine">Партии от 1 008 бутылок. Для партий меньше другой поставщик: от 170 до 280 ₸ за бутылку, цена зависит от тиража и адреса. Точную сумму считаем под вашу задачу.</p>
+ <p class="fine">Партии от 1 008 бутылок — один поставщик. До 1 008 — подберём из двух поставщиков: от 170 до 280 ₸ за бутылку, цена зависит от тиража и адреса. Точную сумму считаем под вашу задачу.</p>
 </div></section>
 
 <section class="band" id="butylki" data-nav="ceny" aria-labelledby="h-bot"><div class="wrap botw">
  <div class="btx"><h2 id="h-bot">Наши бутылки</h2><p class="lead">Бутылки у нас разные: всё зависит от поставщика и объёма, 0,5 или 1 л. Обе бутылки есть в 3D-конструкторе наверху страницы.</p></div>
- <figure><img src="bottle-alsu.jpg" alt="Бутылка ALSU с синей крышкой и этикеткой-образцом" width="720" height="900" loading="lazy" decoding="async"><figcaption><b>ALSU</b>Образец этикетки: слева место под ваш логотип, справа состав и QR-код.</figcaption><a class="go" href="#stage" data-pick="alsu">Покрутить в 3D<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></figure>
- <figure><img class="alc" src="alcor.jpg" alt="Бутылка VV Water с этикеткой ALCØR" width="720" height="1280" loading="lazy" decoding="async"><figcaption><b>VV Water</b>Только 0,5 л. На фото этикетка ALCØR, внизу полоса ALSU.</figcaption><a class="go" href="#stage" data-pick="vv">Покрутить в 3D<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></figure>
+ <figure><img src="bottle-alsu.jpg" alt="Бутылка 1 с синей крышкой и этикеткой-образцом" width="720" height="900" loading="lazy" decoding="async"><figcaption><b>Бутылка 1</b>Образец этикетки: слева место под ваш логотип, справа состав и QR-код.</figcaption><a class="go" href="#stage" data-pick="alsu">Покрутить в 3D<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></figure>
+ <figure><img class="alc" src="alcor.jpg" alt="Бутылка 2 с этикеткой ALCOR" width="720" height="1280" loading="lazy" decoding="async"><figcaption><b>Бутылка 2 · только 0,5 л</b>На фото этикетка ALCOR, внизу полоса ALSU.</figcaption><a class="go" href="#stage" data-pick="vv">Покрутить в 3D<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></figure>
 </div></section>
 
 <section class="band" id="process" data-nav="process" aria-labelledby="h-proc"><div class="wrap">
  <div class="shead"><h2 id="h-proc">От макета до рук за 4 шага</h2><p class="lead">Весь процесс берём на себя: макет, производство и доставку по Алматы.</p></div>
- <ol class="steps">
-  <li><span class="n">Шаг 1</span><h3>Заявка и расчёт</h3><p>Обсуждаем задачу и считаем тираж под ваш бизнес.</p></li>
-  <li><span class="n">Шаг 2</span><h3>Макет этикетки</h3><p>Этикетка 50 × 250 мм. Проектируем её как часть айдентики вашего бренда.</p></li>
-  <li><span class="n">Шаг 3</span><h3>Производство</h3><p>14 дней после согласования макета.</p></li>
-  <li><span class="n">Шаг 4</span><h3>Доставка и отчёт</h3><p>Привозим по Алматы и присылаем фото и видео отгруженной партии.</p></li>
- </ol>
+ <div class="stp">
+  <div class="stp-list">
+   <button type="button" data-st="0" aria-pressed="true"><span class="k">Шаг 1</span>Заявка и расчёт</button>
+   <button type="button" data-st="1" aria-pressed="false"><span class="k">Шаг 2</span>Макет этикетки</button>
+   <button type="button" data-st="2" aria-pressed="false"><span class="k">Шаг 3</span>Производство</button>
+   <button type="button" data-st="3" aria-pressed="false"><span class="k">Шаг 4</span>Доставка и отчёт</button>
+  </div>
+  <div class="stp-panes">
+   <div class="stp-pane on" data-sp="0"><div class="stp-n">1</div><h3>Заявка и расчёт</h3><p>Обсуждаем задачу и считаем тираж под ваш бизнес.</p>
+    <svg class="stp-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></div>
+   <div class="stp-pane" data-sp="1"><div class="stp-n">2</div><h3>Макет этикетки</h3><p>Этикетка 50 × 250 мм. Проектируем её как часть айдентики вашего бренда.</p>
+    <svg class="stp-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 10v10"/></svg></div>
+   <div class="stp-pane" data-sp="2"><div class="stp-n">3</div><h3>Производство</h3><p>14 дней после согласования макета.</p>
+    <svg class="stp-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4v3c2 1 3 3 3 6v8a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1v-8c0-3 1-5 3-6z"/><path d="M7 15h10"/></svg></div>
+   <div class="stp-pane" data-sp="3"><div class="stp-n">4</div><h3>Доставка и отчёт</h3><p>Привозим по Алматы и присылаем фото и видео отгруженной партии.</p>
+    <svg class="stp-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div>
+  </div>
+ </div></ol>
  <div class="proof">
+  <h3 class="sub">Что вы получаете</h3>
   <div class="pf">
    <div><b>Фото и видео каждой партии</b><p>Снимаем отгруженную партию вживую и присылаем вам.</p></div>
-   <div><b>Сертификаты на воду</b><p>Все сертификаты на воду есть.</p></div>
-   <div><b>Кому подходит</b><p>Офисы, автосалоны, фитнес-клубы, отели и деловые мероприятия.</p></div>
+   <div><b>Сертификаты на воду</b><p>Сертификаты поставщика — по запросу.</p></div>
+   <div><b>Кому подходит</b><p>Офисы, автосалоны, фитнес-клубы, отели, банки, застройщики и деловые мероприятия.</p></div>
    <a class="go" href="#sravnenie">Сравнить с таргетом в Instagram<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
  </div>
@@ -528,64 +608,68 @@ table.pk{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}
 
 <div class="view" data-view="sravnenie" hidden>
 <section class="band" id="sravnenie" data-nav="sravnenie" aria-labelledby="h-calc"><div class="wrap">
- <div class="shead"><h2 id="h-calc">Таргет в Instagram или бутылки ALSU</h2><p class="lead">Подвиньте бюджет и сравните, что получите за те же деньги.</p></div>
- <div class="calc">
-  <div class="cin">
-   <label class="cl" for="bud">Рекламный бюджет</label>
-   <output class="co2" id="budOut" for="bud"></output>
-   <input type="range" id="bud" min="50000" max="1500000" step="5000" value="150000">
-   <div class="seg" id="budPre" role="group" aria-label="Быстрый выбор бюджета"><button type="button" data-b="75000">75 000 ₸</button><button type="button" data-b="150000">150 000 ₸</button><button type="button" data-b="300000">300 000 ₸</button><button type="button" data-b="750000">750 000 ₸</button></div>
-   <details class="asm"><summary>Допущения расчёта</summary>
-    <label><span>Цена 1 000 показов в Instagram, ₸</span><input type="number" id="cpm" min="100" max="20000" step="50" value="2500" inputmode="numeric"></label>
-    <p>Ориентир. Подставьте цифру из своего рекламного кабинета: она зависит от аудитории и сезона.</p>
-    <label><span>Сколько минут бутылка рядом с человеком</span><input type="number" id="mins" min="1" max="240" step="1" value="5" inputmode="numeric"></label>
-    <p>Ваше допущение: пока человек пьёт воду, бутылка у него в руках или на столе. Мы это время не измеряли.</p>
-   </details>
-  </div>
-  <div class="cres">
-   <div class="cc"><span class="ct">Instagram, таргет</span><b id="igN"></b><span class="cu" id="igU"></span><p id="igT"></p></div>
-   <div class="cc al"><span class="ct">ALSU</span><b id="alN"></b><span class="cu" id="alU"></span><p id="alT"></p></div>
-   <div class="cbar" aria-hidden="true"><span>Внимание к рекламе, часов</span><div><em>Instagram</em><i><s id="barIg"></s></i><strong id="barIgT"></strong></div><div><em>ALSU</em><i><s id="barAl"></s></i><strong id="barAlT"></strong></div></div>
-   <p class="fine">1,7 секунды: столько в среднем человек смотрит на материал в мобильной ленте (исследование Facebook IQ, 2016). Бутылки ALSU посчитаны по ценам с этой страницы.</p>
-  </div>
+ <div class="shead"><h2 id="h-calc">Почему выбрать нас</h2><p class="lead">Сравниваем три канала: ALSU, таргет в Instagram и билборд.</p></div>
+ <div class="cmp-d"><table class="cmp" aria-label="Сравнение каналов">
+  <thead><tr><th scope="col"></th><th scope="col" class="us">ALSU</th><th scope="col">Таргет</th><th scope="col">Билборд</th></tr></thead>
+  <tbody>
+   <tr><th scope="row">Можно пролистать или скрыть</th><td class="us">Нет, бутылка в руках</td><td>Да, в один свайп</td><td>Нет, но проезжают мимо</td></tr>
+   <tr><th scope="row">Сколько длится контакт</th><td class="us">Пока бутылка в руках и на столе</td><td>1,7 секунды в ленте</td><td>Секунды, пока едут мимо</td></tr>
+   <tr><th scope="row">Порог входа</th><td class="us">От 84 000 ₸ с компании при 3 компаниях</td><td>Любой бюджет</td><td>Аренда щита на месяц</td></tr>
+   <tr><th scope="row">Можно отследить</th><td class="us">Да, по QR-коду на этикетке</td><td>Да, клики и охват</td><td>Сложно</td></tr>
+  </tbody></table></div>
+ <div class="cmp-m">
+  <div class="cmp-card us"><h3>ALSU</h3><ul><li><b>Можно пролистать или скрыть</b>Нет, бутылка в руках</li><li><b>Сколько длится контакт</b>Пока бутылка в руках и на столе</li><li><b>Порог входа</b>От 84 000 ₸ с компании при 3 компаниях</li><li><b>Можно отследить</b>Да, по QR-коду на этикетке</li></ul></div>
+  <div class="cmp-card"><h3>Таргет</h3><ul><li><b>Можно пролистать или скрыть</b>Да, в один свайп</li><li><b>Сколько длится контакт</b>1,7 секунды в ленте</li><li><b>Порог входа</b>Любой бюджет</li><li><b>Можно отследить</b>Да, клики и охват</li></ul></div>
+  <div class="cmp-card"><h3>Билборд</h3><ul><li><b>Можно пролистать или скрыть</b>Нет, но проезжают мимо</li><li><b>Сколько длится контакт</b>Секунды, пока едут мимо</li><li><b>Порог входа</b>Аренда щита на месяц</li><li><b>Можно отследить</b>Сложно</li></ul></div>
  </div>
-</div></section>
+ <p class="fine">1,7 секунды: столько в среднем человек смотрит на материал в мобильной ленте (исследование Facebook IQ, 2016).</p>
+</div></section></section>
 </div>
 
 <div class="view" data-view="o-nas" hidden>
 <section class="band" id="o-nas" data-nav="o-nas" aria-labelledby="h-about"><div class="wrap">
  <h2 id="h-about" class="ah">ALSU: корпоративная вода и физическая реклама в Алматы</h2>
  <p class="lead al1">Мы превращаем обычную бутылку воды в рекламный носитель, который нельзя пролистать или закрыть блокировщиком.</p>
+ <p class="lead" style="margin-top:12px">AL — от казахского «ал» (возьми), SU — вода.</p>
  <div class="ab2">
   <div><h3>Зачем мы создали ALSU</h3>
    <p>Цифровая реклама перегрета. Баннер в ленте пролистывают за полсекунды, а привлечение клиента дорожает с каждым годом.</p>
-   <p>Бутылка воды работает иначе. Человек берёт её в руки, ставит на рабочий стол, носит с собой в университет, офис или спортзал. Ваш логотип не исчезает через секунду, а остаётся рядом с человеком всё время, пока он пьёт воду. Поэтому для нас это не просто реклама, а эмоциональный контакт с брендом.</p></div>
+   <p>Бутылка воды работает иначе. Человек берёт её в руки, ставит на рабочий стол, носит с собой в университет, офис или спортзал.</p>
+   <p>Ваш логотип не исчезает через секунду, а остаётся рядом, пока человек пьёт воду. Для нас это эмоциональный контакт с брендом, а не просто реклама.</p></div>
   <div><h3>Два формата работы</h3>
    <ul class="fm"><li><b>Корпоративная вода под ключ.</b> Вода 0,5 л с вашей этикеткой для офисов, автосалонов, фитнес-клубов, отелей и деловых мероприятий. Весь процесс берём на себя: макет, производство и доставку по Алматы.</li>
    <li><b>Реклама на общей этикетке.</b> Несколько брендов размещаются на одной партии и делят стоимость тиража между собой. Так даже небольшая компания получает заметный физический формат. Вы платите за реальный контакт с людьми, а не за холодные показы в сети.</li></ul></div>
  </div>
  <h3 class="sub">ALSU в фактах</h3>
  <ul class="facts">
-  <li><b>Резиденты Narxoz Incubator и Technopark Narxoz.</b> Проект развивается внутри предпринимательской экосистемы Нархоза.</li>
-  <li><b>Уже работали с Technopark Narxoz и ALCOR.</b></li>
-  <li><b>Партии от 1 008 бутылок.</b> Минимальный тираж формата 0,5 л. Подходит и для первого теста, и для регулярных поставок.</li>
-  <li><b>Производство за 14 дней</b> после согласования макета.</li>
-  <li><b>Этикетка 50×250 мм.</b> Мы проектируем её как часть айдентики вашего бренда, а не как навязчивую листовку.</li>
-  <li><b>Фото- и видеоотчёт</b> после каждого размещения.</li>
- </ul>
+  <li><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V8l6-4 6 4v12M10 20v-5h4v5"/></svg></span><div><b>Резиденты Narxoz Incubator и Technopark Narxoz.</b> Проект развивается внутри предпринимательской экосистемы Нархоза.</div></li>
+  <li><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8l9-4 9 4v9l-9 4-9-4z"/><path d="M3 8l9 4 9-4M12 12v9"/></svg></span><div><b>Партии от 1 008 бутылок.</b> Минимальный тираж формата 0,5 л. Подходит и для первого теста, и для регулярных поставок.</div></li>
+  <li><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><div><b>Производство за 14 дней</b> после согласования макета.</div></li>
+  <li><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="2"/><path d="M7 12h10"/></svg></span><div><b>Этикетка 50×250 мм.</b> Мы проектируем её как часть айдентики вашего бренда, а не как навязчивую листовку.</div></li>
+  <li><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h4l2-3h4l2 3h4v11H4z"/><circle cx="12" cy="13" r="3"/></svg></span><div><b>Фото- и видеоотчёт</b> после каждого размещения.</div></li>
+</ul></ul>
  <h3 class="sub">Команда</h3>
  <ul class="team">
-  <li><span class="av" aria-hidden="true">ДА</span><b>Данила Афанасьев</b><span>сооснователь</span></li>
-  <li><span class="av" aria-hidden="true">ТТ</span><b>Таир Тажибаев</b><span>сооснователь</span></li>
-  <li><span class="av" aria-hidden="true">АЕ</span><b>Артур Егизбаев</b><span>отвечает за техническую часть проекта</span></li>
- </ul>
+  <li><img class="av av-ph" src="danila.jpg" alt="Данила Афанасьев" width="72" height="72" loading="lazy" decoding="async"><div><b>Данила Афанасьев</b><span>сооснователь</span></div></li>
+  <li><span class="av" aria-hidden="true">ТТ</span><div><b>Таир Тажибаев</b><span>сооснователь</span></div></li>
+  <li><span class="av" aria-hidden="true">АЕ</span><div><b>Артур Егизбаев</b><span>отвечает за техническую часть проекта</span></div></li>
+ </ul></ul>
  <p class="lead tm">Мы работаем без лишней бюрократии: быстро согласуем дизайн, держим сроки и честно считаем экономику каждой партии.</p>
 </div></section>
 </div>
 
-<section class="partners" aria-labelledby="h-partners"><div class="wrap pt"><h2 id="h-partners">Нам доверяют</h2>
- <div class="mq"><div class="mqt"><span class="wm alc">ALCØR</span><span class="wm nx"><b>NARXOZ</b><small>TECHNOPARK</small></span><span class="wm alc" aria-hidden="true">ALCØR</span><span class="wm nx" aria-hidden="true"><b>NARXOZ</b><small>TECHNOPARK</small></span><span class="wm alc" aria-hidden="true">ALCØR</span><span class="wm nx" aria-hidden="true"><b>NARXOZ</b><small>TECHNOPARK</small></span><span class="wm alc" aria-hidden="true">ALCØR</span><span class="wm nx" aria-hidden="true"><b>NARXOZ</b><small>TECHNOPARK</small></span><span class="wm alc" aria-hidden="true">ALCØR</span><span class="wm nx" aria-hidden="true"><b>NARXOZ</b><small>TECHNOPARK</small></span><span class="wm alc" aria-hidden="true">ALCØR</span><span class="wm nx" aria-hidden="true"><b>NARXOZ</b><small>TECHNOPARK</small></span><span class="wm alc" aria-hidden="true">ALCØR</span><span class="wm nx" aria-hidden="true"><b>NARXOZ</b><small>TECHNOPARK</small></span><span class="wm alc" aria-hidden="true">ALCØR</span><span class="wm nx" aria-hidden="true"><b>NARXOZ</b><small>TECHNOPARK</small></span></div></div>
+<section class="partners" aria-labelledby="h-partners"><div class="wrap"><h2 id="h-partners">Нам доверяют</h2>
+ <p class="lead">Уже работали с ALCOR, Technopark Narxoz, Narxoz Incubator, Just Speak It, Kop Soz и Smart Service.</p>
+ <div class="pgrid">
+  <div class="pc"><img src="partner-just-speak-it.jpg" alt="Just Speak It" width="200" height="200" loading="lazy" decoding="async"></div>
+  <div class="pc"><img src="partner-kop-soz.png" alt="Kop Soz" width="200" height="200" loading="lazy" decoding="async"></div>
+  <div class="pc"><span>ALCOR</span></div>
+  <div class="pc"><span>NARXOZ<small>TECHNOPARK</small></span></div>
+  <div class="pc"><span>NARXOZ<small>INCUBATOR</small></span></div>
+  <div class="pc"><span>SMART SERVICE</span></div>
+ </div>
 </div></section>
+<section class="expo" aria-label="Technopark EXPO"><div class="wrap"><p>Официальные партнёры Technopark EXPO. Крупнейшая технологическая выставка в истории Университета Нархоз. 14 декабря, хаб и актовый зал, 40 команд.</p></div></section></section>
 
 <section class="band tint" id="kontakty" data-nav="kontakty" aria-labelledby="h-cont"><div class="wrap contact">
  <div><h2 id="h-cont">Обсудим вашу партию</h2>
@@ -600,22 +684,20 @@ table.pk{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}
    <p class="note">Заявка откроется в WhatsApp ALSU с готовым текстом. Макет из конструктора добавится сам.</p>
   </form></div>
  <div class="cbox"><h3>Наши контакты</h3>
-  <div class="crow"><span class="ck">Данила Афанасьев, сооснователь</span><span class="todo">номер добавим</span></div>
-  <div class="crow"><span class="ck">Таир Тажибаев, сооснователь</span><span class="todo">номер добавим</span></div>
   <div class="crow"><span class="ck">Артур Егизбаев, техническая часть</span><a href="https://www.linkedin.com/in/artur-yegizbayev-242aa944b/" target="_blank" rel="noopener">LinkedIn</a></div>
-  <div class="crow"><span class="ck">WhatsApp ALSU</span><a href="https://wa.me/77027774250" target="_blank" rel="noopener">+7 702 777 4250</a></div>
+  <div class="crow"><span class="ck">WhatsApp ALSU</span><a href="https://wa.me/77027774250" target="_blank" rel="noopener">+7 702 777 4250</a></div>
   <div class="crow"><span class="ck">Почта</span><a href="mailto:alsubrandwater@gmail.com">alsubrandwater@gmail.com</a><button type="button" class="lnk" data-copy="alsubrandwater@gmail.com">Копировать</button></div>
   <div class="crow"><span class="ck">Instagram</span><a href="https://www.instagram.com/alsu_water/" target="_blank" rel="noopener">@alsu_water</a></div>
   <div class="crow"><span class="ck">Threads</span><a href="https://www.threads.com/@alsu_water" target="_blank" rel="noopener">@alsu_water</a></div>
-  <div class="crow"><span class="ck">LinkedIn ALSU</span><span class="todo">ссылку добавим</span></div>
  </div>
 </div></section>
 </main>
 
 <footer class="foot"><div class="wrap ft">
- <a class="logo" href="#etiketka" aria-label="ALSU, главная"><img src="logo-w.png" alt="ALSU" width="111" height="26"></a>
+ <a class="logo" href="#etiketka" aria-label="ALSU, главная"><img src="logo-w.png" alt="ALSU" width="170" height="90"></a>
  <span class="res">Резиденты Narxoz Incubator · Партнёры Technopark Narxoz</span>
  <span>Концепт редизайна alsu.com.kz · не официальный сайт ALSU</span>
+ <span>Все прототипы и макеты могут отличаться от реальных продуктов.</span>
 </div></footer>
 
 <div class="sip" id="sip" aria-hidden="true">
@@ -636,9 +718,8 @@ table.pk{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}
 {
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var RM=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
-var LANG='ru';try{var l0=localStorage.getItem('alsu-lang');if(l0==='kk'||l0==='en')LANG=l0}catch(e){}
-var I18N={kk:{"ALSU Печать на воде": "ALSU Судағы баспа", "Язык сайта": "Сайт тілі", "ALSU, главная": "ALSU, басты бет", "Заявка": "Өтінім", "Цены": "Бағалар", "Кому подходит": "Кімге лайық", "Потяните бутылку, чтобы повернуть": "Бұру үшін бөтелкені тартыңыз", "Бутылка": "Бөтелке", "Этикетка": "Заттаңба", "Состав, мг/л": "Құрамы, мг/л", "Формат": "Формат", "за бутылку": "бір бөтелке", "Тираж": "Таралым", "Итого": "Барлығы", "Производство": "Өндіріс", "QR-код": "QR-код", "Оставить заявку": "Өтінім қалдыру", "Имя": "Аты", "Компания": "Компания", "Телефон или почта": "Телефон немесе пошта", "Скопировать заявку": "Өтінімді көшіру", "Копировать": "Көшіру", "О нас": "Біз туралы", "0,5 л": "0,5 л", "1 л": "1 л", "ТОО «Ваш поставщик», г. Алматы": "«Сіздің жеткізуші» ЖШС, Алматы қ.", "Хранить при +2…+25 °C. Годен 12 месяцев": "+2…+25 °C-та сақтаңыз. Жарамдылығы 12 ай", "минерализация": "минералдану", "Свой цвет": "Өз түсіңіз", "бутылок": "бөтелке", "Макет сброшен": "Макет тасталды", "Файл скачивается": "Файл жүктелуде", "Скачивание недоступно в этом окне": "Бұл терезеде жүктеу қолжетімсіз", "Файл сохранён": "Файл сақталды", "Развёртка этикетки": "Заттаңба жаймасы", "Заявка ALSU": "ALSU өтінімі", "Выделите и скопируйте вручную": "Қолмен белгілеп, көшіріңіз", "Скопировано": "Көшірілді", "мм": "мм", "Реклама, которую берут в руки": "Қолға алатын жарнама", "Концепт · не официальный сайт ALSU": "Концепт · ALSU-дың ресми сайты емес", "Разделы сайта": "Сайт бөлімдері", "Как работаем": "Қалай жұмыс істейміз", "Контакты": "Байланыс", "Бутылка ALSU 0,5 л в 3D. Потяните, чтобы повернуть": "ALSU 0,5 л бөтелкесі 3D-де. Айналдыру үшін тартыңыз", "Показать сторону бутылки": "Бөтелкенің жағын көрсету", "Логотипы": "Логотиптер", "Состав и QR": "Құрамы және QR", "3D не запустился в этом окне. Ниже — развёртка этикетки.": "3D бұл терезеде іске қосылмады. Төменде — заттаңбаның жайылмасы.", "Вращать": "Айналдыру", "Сколько компаний на этикетке": "Заттаңбада неше компания", "Есть свой дизайн?": "Өз дизайныңыз бар ма?", "Загрузить готовую этикетку": "Дайын заттаңбаны жүктеу", "Скачать шаблон": "Үлгіні жүктеп алу", "Готовая этикетка на бутылке. Состав и QR остаются на своём месте.": "Дайын заттаңба бөтелкеде. Құрамы мен QR өз орнында қалады.", "Убрать": "Алып тастау", "Фон этикетки": "Заттаңба фоны", "Белый": "Ақ", "Голубой": "Көгілдір", "Синий ALSU": "ALSU көгі", "Печатать QR-код на этикетке": "Заттаңбаға QR-код басу", "Ссылка для QR-кода": "QR-кодқа арналған сілтеме", "Скачать макет PNG": "PNG макетін жүктеп алу", "Сбросить": "Тазарту", "Шаг 1": "1-қадам", "Шаг 2": "2-қадам", "Шаг 3": "3-қадам", "Шаг 4": "4-қадам", "Концепт редизайна alsu.com.kz · не официальный сайт ALSU": "alsu.com.kz редизайн концепті · ALSU-дың ресми сайты емес", "Не удалось скопировать": "Көшіру мүмкін болмады", "Нужна картинка: PNG, JPG или SVG": "Сурет қажет: PNG, JPG немесе SVG", "Не удалось открыть файл": "Файлды ашу мүмкін болмады", "Логотип на этикетке": "Логотип заттаңбада", "Готовая этикетка на бутылке": "Дайын заттаңба бөтелкеде", "компании": "компания", "заказчика": "тапсырыс беруші", "ЛОГО": "ЛОГО", "Вода питьевая негазированная": "Газдалмаған ауыз су", "Производитель": "Өндіруші", "Сканируйте QR-код": "QR-кодты сканерлеңіз", "Название компании": "Компания атауы", "Логотип": "Логотип", "Убрать логотип": "Логотипті алып тастау", "Компаний на этикетке": "Заттаңбадағы компаниялар", "Своя готовая этикетка, файл пришлю в этом чате": "Өз дайын заттаңбам, файлды осы чатта жіберемін", "файлы пришлю в этом чате": "файлдарды осы чатта жіберемін", "без QR": "QR-сыз", "Заявка скопирована": "Өтінім көшірілді", "Макет этикетки ALSU": "ALSU заттаңба макеті", "Состав, производитель и QR: место закреплено": "Құрамы, өндіруші және QR: орны бекітілген", "Отпустите, чтобы поставить логотип": "Логотипті қою үшін жіберіңіз", "Логотип лучше в PNG с прозрачным фоном. Его можно перетащить на бутылку или вставить из буфера обмена.": "Логотип мөлдір фонды PNG болғаны жақсы. Оны бөтелкеге сүйреп әкелуге немесе алмасу буферінен қоюға болады.", "Логотипа или макета ещё нет?": "Логотип немесе макет әлі жоқ па?", "Скопируйте задание и вставьте его в ChatGPT или другой ИИ. В нём размеры этикетки в миллиметрах и что где печатается. ИИ задаст вопросы о вашем бренде и поможет сделать логотип или всю этикетку в PNG, а вы загрузите её сюда.": "Тапсырманы көшіріп, ChatGPT-ге немесе басқа ЖИ-ге қойыңыз. Онда заттаңбаның миллиметрдегі өлшемдері және не қайда басылатыны жазылған. ЖИ брендіңіз туралы сұрақтар қойып, логотипті немесе бүкіл заттаңбаны PNG форматында жасауға көмектеседі, ал сіз оны осында жүктейсіз.", "Скопировать задание для ИИ": "ЖИ-ге тапсырманы көшіру", "Показать текст": "Мәтінді көрсету", "Скрыть текст": "Мәтінді жасыру", "Задание для ИИ": "ЖИ-ге арналған тапсырма", "Ты дизайнер этикеток. Помоги мне сделать дизайн рекламы для бутылки воды ALSU.": "Сен заттаңба дизайнерісің. ALSU су бөтелкесіне арналған жарнама дизайнын жасауға көмектес.", "Как работаем:": "Қалай жұмыс істейміз:", "1. Сначала задай мне 5–7 коротких вопросов, по одному за раз: о компании и аудитории, о цветах и шрифтах бренда, есть ли уже логотип, какое нужно настроение, куда ведёт QR-код.": "1. Алдымен маған 5–7 қысқа сұрақ қой, бір-бірден: компания мен аудитория туралы, бренд түстері мен қаріптері туралы, логотип бар ма, қандай көңіл-күй керек, QR-код қайда апарады.", "2. Потом предложи 3 идеи, по два-три предложения каждая.": "2. Содан кейін 3 идея ұсын, әрқайсысы екі-үш сөйлем.", "3. Сделай ту, что я выберу: логотип или всю этикетку по размерам ниже.": "3. Мен таңдағанын жаса: логотипті немесе төмендегі өлшемдер бойынша бүкіл заттаңбаны.", "- цвета ALSU: синий #005CCA, голубой #1580F0, белый.": "- ALSU түстері: көк #005CCA, көгілдір #1580F0, ақ.", "Зоны этикетки слева направо:": "Заттаңба аймақтары солдан оңға қарай:", "Мой выбор в конструкторе на сайте:": "Сайттағы конструкторда таңдағаным:", "Что нужно на выходе:": "Нәтижесінде не керек:", "- текст не мельче 2 мм по высоте, цвета контрастные, линии не тоньше 0,3 мм.": "- мәтін биіктігі 2 мм-ден кем емес, түстер контрастты, сызықтар 0,3 мм-ден жіңішке емес.", "Если ты не умеешь рисовать картинки, дай подробное описание макета и готовый промпт для генератора изображений.": "Егер сурет сала алмасаң, макеттің толық сипаттамасын және сурет генераторына дайын промпт бер.", "Готовый PNG я загружу в конструктор на сайте ALSU: логотип кнопкой «Логотип», всю этикетку кнопкой «Загрузить готовую этикетку».": "Дайын PNG-ді ALSU сайтындағы конструкторға жүктеймін: логотипті «Логотип» батырмасымен, бүкіл заттаңбаны «Дайын заттаңбаны жүктеу» батырмасымен.", "Отвечай на русском языке.": "Қазақ тілінде жауап бер.", "Задание скопировано. Вставьте его в чат с ИИ": "Тапсырма көшірілді. Оны ЖИ чатына қойыңыз", "Полоса ALSU": "ALSU жолағы", "Таргет или ALSU": "Таргет немесе ALSU", "Мы превращаем обычную бутылку воды в рекламный носитель, который нельзя пролистать или закрыть блокировщиком. Бутылку и крышку не меняем: на этикетке ваш логотип или логотипы до трёх компаний.": "Біз қарапайым су бөтелкесін айналдырып өтуге немесе блокатормен жабуға болмайтын жарнама тасығышына айналдырамыз. Бөтелке мен қақпақты өзгертпейміз: заттаңбада сіздің логотипіңіз немесе үш компанияға дейінгі логотиптер.", "Живой QR-код": "Тірі QR-код", "Наведите камеру телефона: откроется WhatsApp с готовым сообщением": "Телефон камерасын бағыттаңыз: дайын хабарламасы бар WhatsApp ашылады", "Логотипы: от 1 до 3 компаний": "Логотиптер: 1-ден 3 компанияға дейін", "Бутылка, формат и тираж": "Бөтелке, формат және таралым", "Объём бутылки": "Бөтелке көлемі", "Прямая поставка": "Тікелей жеткізу", "Стенд или ивент": "Стенд немесе ивент", "Меньше 1 008": "1 008-ден аз", "Этикетка 50 × 250 мм. Внизу всегда полоса ALSU, а состав и производитель печатаются на каждой бутылке на закреплённом месте. 3D показывает бутылку 0,5 л.": "Заттаңба 50 × 250 мм. Төменгі жағында әрқашан ALSU жолағы, ал құрамы мен өндіруші әр бөтелкеде бекітілген орында басылады. 3D 0,5 л бөтелкені көрсетеді.", "Цена за бутылку": "Бір бөтелкенің бағасы", "Цена зависит от объёма бутылки и от того, как вода попадёт к людям. Бутылку и крышку не красим, меняется только этикетка.": "Баға бөтелке көлеміне және судың адамдарға қалай жететініне байланысты. Бөтелке мен қақпақты боямаймыз, тек заттаңба өзгереді.", "Привозим партию к вам: в офис, автосалон, фитнес-клуб или отель.": "Партияны сізге әкелеміз: кеңсеге, автосалонға, фитнес-клубқа немесе қонақүйге.", "Раздача со стенда или поставка воды на мероприятие.": "Стендтен тарату немесе іс-шараға су жеткізу.", "Общая этикетка": "Ортақ заттаңба", "с компании": "әр компаниядан", "Этикетку делят три компании: 1 008 бутылок × 250 ₸ ÷ 3. Так даже небольшая компания получает заметный физический формат.": "Заттаңбаны үш компания бөліседі: 1 008 бөтелке × 250 ₸ ÷ 3. Осылайша шағын компания да байқалатын физикалық форматқа ие болады.", "Партии от 1 008 бутылок. Для партий меньше другой поставщик: от 170 до 280 ₸ за бутылку, цена зависит от тиража и адреса. Точную сумму считаем под вашу задачу.": "Партиялар 1 008 бөтелкеден бастап. Одан аз партияларды басқа жеткізуші жасайды: бір бөтелке 170–280 ₸, баға таралым мен мекенжайға байланысты. Нақты соманы сіздің міндетіңізге қарай есептейміз.", "От макета до рук за 4 шага": "Макеттен қолға дейін 4 қадамда", "Весь процесс берём на себя: макет, производство и доставку по Алматы.": "Бүкіл процесті өзіміз атқарамыз: макет, өндіріс және Алматы бойынша жеткізу.", "Заявка и расчёт": "Өтінім және есептеу", "Обсуждаем задачу и считаем тираж под ваш бизнес.": "Міндетті талқылап, таралымды сіздің бизнесіңізге қарай есептейміз.", "Макет этикетки": "Заттаңба макеті", "Этикетка 50 × 250 мм. Проектируем её как часть айдентики вашего бренда.": "Заттаңба 50 × 250 мм. Оны брендіңіздің айдентикасының бөлігі ретінде жобалаймыз.", "14 дней после согласования макета.": "Макет келісілгеннен кейін 14 күн.", "Доставка и отчёт": "Жеткізу және есеп", "Привозим по Алматы и присылаем фото и видео отгруженной партии.": "Алматы бойынша әкеліп, жөнелтілген партияның фото мен видеосын жібереміз.", "Фото и видео каждой партии": "Әр партияның фотосы мен видеосы", "Снимаем отгруженную партию вживую и присылаем вам.": "Жөнелтілген партияны тікелей түсіріп, сізге жібереміз.", "Сертификаты на воду": "Су сертификаттары", "Офисы, автосалоны, фитнес-клубы, отели и деловые мероприятия.": "Кеңселер, автосалондар, фитнес-клубтар, қонақүйлер және іскерлік іс-шаралар.", "Сравнить с таргетом в Instagram": "Instagram-дағы таргетпен салыстыру", "Таргет в Instagram или бутылки ALSU": "Instagram-дағы таргет немесе ALSU бөтелкелері", "Подвиньте бюджет и сравните, что получите за те же деньги.": "Бюджетті жылжытып, сол ақшаға не алатыныңызды салыстырыңыз.", "Рекламный бюджет": "Жарнама бюджеті", "Быстрый выбор бюджета": "Бюджетті жылдам таңдау", "Допущения расчёта": "Есептеу болжамдары", "Цена 1 000 показов в Instagram, ₸": "Instagram-да 1 000 көрсетілімнің бағасы, ₸", "Ориентир. Подставьте цифру из своего рекламного кабинета: она зависит от аудитории и сезона.": "Бағдар. Жарнама кабинетіңіздегі санды қойыңыз: ол аудитория мен маусымға байланысты.", "Сколько минут бутылка рядом с человеком": "Бөтелке адамның қасында неше минут болады", "Ваше допущение: пока человек пьёт воду, бутылка у него в руках или на столе. Мы это время не измеряли.": "Сіздің болжамыңыз: адам су ішіп жүргенде бөтелке оның қолында немесе үстелінде тұрады. Бұл уақытты біз өлшеген жоқпыз.", "Instagram, таргет": "Instagram, таргет", "Внимание к рекламе, часов": "Жарнамаға назар, сағат", "1,7 секунды: столько в среднем человек смотрит на материал в мобильной ленте (исследование Facebook IQ, 2016). Бутылки ALSU посчитаны по ценам с этой страницы.": "1,7 секунд: адам мобильді таспадағы материалға орта есеппен осынша қарайды (Facebook IQ зерттеуі, 2016). ALSU бөтелкелері осы беттегі бағалар бойынша есептелген.", "ALSU: корпоративная вода и физическая реклама в Алматы": "ALSU: Алматыдағы корпоративтік су және физикалық жарнама", "Мы превращаем обычную бутылку воды в рекламный носитель, который нельзя пролистать или закрыть блокировщиком.": "Біз қарапайым су бөтелкесін айналдырып өтуге немесе блокатормен жабуға болмайтын жарнама тасығышына айналдырамыз.", "Зачем мы создали ALSU": "ALSU-ды неге құрдық", "Цифровая реклама перегрета. Баннер в ленте пролистывают за полсекунды, а привлечение клиента дорожает с каждым годом.": "Цифрлық жарнама қызып кеткен. Таспадағы баннерді жарты секундта айналдырып өтеді, ал клиент тарту жылдан жылға қымбаттап барады.", "Бутылка воды работает иначе. Человек берёт её в руки, ставит на рабочий стол, носит с собой в университет, офис или спортзал. Ваш логотип не исчезает через секунду, а остаётся рядом с человеком всё время, пока он пьёт воду. Поэтому для нас это не просто реклама, а эмоциональный контакт с брендом.": "Су бөтелкесі басқаша жұмыс істейді. Адам оны қолына алады, жұмыс үстеліне қояды, университетке, кеңсеге немесе спортзалға өзімен бірге алып жүреді. Сіздің логотипіңіз бір секундтан кейін жоғалмайды, адам су ішіп жүрген барлық уақытта оның қасында қалады. Сондықтан біз үшін бұл жай жарнама емес, брендпен эмоциялық байланыс.", "Два формата работы": "Жұмыстың екі форматы", "Корпоративная вода под ключ.": "Корпоративтік су – толық қызмет.", "Вода 0,5 л с вашей этикеткой для офисов, автосалонов, фитнес-клубов, отелей и деловых мероприятий. Весь процесс берём на себя: макет, производство и доставку по Алматы.": "Кеңселерге, автосалондарға, фитнес-клубтарға, қонақүйлерге және іскерлік іс-шараларға арналған сіздің заттаңбаңыз бар 0,5 л су. Бүкіл процесті өзіміз атқарамыз: макет, өндіріс және Алматы бойынша жеткізу.", "Реклама на общей этикетке.": "Ортақ заттаңбадағы жарнама.", "Несколько брендов размещаются на одной партии и делят стоимость тиража между собой. Так даже небольшая компания получает заметный физический формат. Вы платите за реальный контакт с людьми, а не за холодные показы в сети.": "Бірнеше бренд бір партияда орналасып, таралым құнын өзара бөліседі. Осылайша шағын компания да байқалатын физикалық форматқа ие болады. Сіз желідегі суық көрсетілімдер үшін емес, адамдармен нақты байланыс үшін төлейсіз.", "ALSU в фактах": "ALSU деректермен", "Резиденты Narxoz Incubator и Technopark Narxoz.": "Narxoz Incubator және Technopark Narxoz резиденттері.", "Проект развивается внутри предпринимательской экосистемы Нархоза.": "Жоба Нархоздың кәсіпкерлік экожүйесінің ішінде дамып жатыр.", "Уже работали с Technopark Narxoz и ALCOR.": "Technopark Narxoz және ALCOR-мен жұмыс істеп көрдік.", "Партии от 1 008 бутылок.": "Партиялар 1 008 бөтелкеден бастап.", "Минимальный тираж формата 0,5 л. Подходит и для первого теста, и для регулярных поставок.": "0,5 л форматының ең аз таралымы. Алғашқы сынақ үшін де, тұрақты жеткізу үшін де жарайды.", "Производство за 14 дней": "14 күнде өндіру", "после согласования макета.": "макет келісілгеннен кейін.", "Этикетка 50×250 мм.": "Заттаңба 50×250 мм.", "Мы проектируем её как часть айдентики вашего бренда, а не как навязчивую листовку.": "Біз оны мазалайтын жапырақша ретінде емес, брендіңіздің айдентикасының бөлігі ретінде жобалаймыз.", "Фото- и видеоотчёт": "Фото және видеоесеп", "после каждого размещения.": "әр орналастырудан кейін.", "Команда": "Команда", "ДА": "ДА", "Данила Афанасьев": "Данила Афанасьев", "сооснователь": "тең құрылтайшы", "ТТ": "ТТ", "Таир Тажибаев": "Таир Тажибаев", "АЕ": "АЕ", "Артур Егизбаев": "Артур Егизбаев", "отвечает за техническую часть проекта": "жобаның техникалық бөлігіне жауап береді", "Мы работаем без лишней бюрократии: быстро согласуем дизайн, держим сроки и честно считаем экономику каждой партии.": "Біз артық бюрократиясыз жұмыс істейміз: дизайнды тез келісеміз, мерзімді сақтаймыз және әр партияның экономикасын адал есептейміз.", "Нам доверяют": "Бізге сенеді", "Обсудим вашу партию": "Партияңызды талқылайық", "Расскажите о задаче, и мы подготовим расчёт тиража под ваш бизнес.": "Міндетіңіз туралы айтыңыз, біз бизнесіңізге қарай таралым есебін дайындаймыз.", "Сколько бутылок, 0,5 или 1 л, куда привезти": "Неше бөтелке, 0,5 немесе 1 л, қайда әкелу керек", "Наши контакты": "Біздің байланыстар", "Данила Афанасьев, сооснователь": "Данила Афанасьев, тең құрылтайшы", "номер добавим": "нөмірін қосамыз", "Таир Тажибаев, сооснователь": "Таир Тажибаев, тең құрылтайшы", "Почта": "Пошта", "ссылку добавим": "сілтемені қосамыз", "Резиденты Narxoz Incubator · Партнёры Technopark Narxoz": "Narxoz Incubator резиденттері · Technopark Narxoz серіктестері", "по запросу": "сұраныс бойынша", "меньше 1 008 бутылок": "1 008 бөтелкеден аз", "по {s} ₸ с каждой из {n} компаний": "{n} компанияның әрқайсысынан {s} ₸", "ALSU · alsu.com.kz · @alsu_water · ауыз су · still water · негазированная вода ·": "ALSU · alsu.com.kz · @alsu_water · ауыз су · still water · негазированная вода ·", "за бутылку: малую партию делает другой поставщик, цена зависит от тиража и адреса": "бір бөтелке: шағын партияны басқа жеткізуші жасайды, баға таралым мен мекенжайға байланысты", "малую партию 1 л считаем отдельно": "1 л шағын партияны бөлек есептейміз", "Общая этикетка от 1 008 бутылок": "1 008 бөтелкеден ортақ заттаңба", "Что такое ALSU: корпоративная вода и физическая реклама в Алматы. Вода с этикеткой компании для офисов, мероприятий и раздачи со стенда. Несколько брендов могут разделить одну этикетку.": "ALSU деген не: Алматыдағы корпоративтік су және физикалық жарнама. Компания заттаңбасы бар су кеңселерге, іс-шараларға және стендтен тарату үшін. Бірнеше бренд бір заттаңбаны бөлісе алады.", "Бутылка и этикетка:": "Бөтелке және заттаңба:", "- бутылка ALSU 0,5 или 1 л, прозрачная. Бутылку и крышку не красим, меняется только этикетка;": "- ALSU бөтелкесі 0,5 немесе 1 л, мөлдір. Бөтелке мен қақпақты боямаймыз, тек заттаңба өзгереді;", "- этикетка 250 × 50 мм (пропорция 5 : 1), опоясывает бутылку, отступ от краёв 3 мм;": "- заттаңба 250 × 50 мм (5 : 1 арақатынасы), бөтелкені орайды, шетінен 3 мм шегініс;", "- внизу по всей длине тёмная полоса ALSU высотой 6 мм (#0A2342) с адресом сайта и Instagram, её не закрываем;": "- төменгі жағында бүкіл ұзындығы бойынша биіктігі 6 мм (#0A2342) қою ALSU жолағы, онда сайт мекенжайы мен Instagram бар, оны жаппаймыз;", "2. 201–247 мм, место закреплено: «Вода питьевая негазированная», состав, производитель, срок годности, QR-код около 14 × 14 мм и объём. Сюда дизайн не заходит.": "2. 201–247 мм, орны бекітілген: «Газсыз ауыз су», құрамы, өндіруші, жарамдылық мерзімі, шамамен 14 × 14 мм QR-код және көлемі. Мұнда дизайн кірмейді.", "- логотип: PNG с прозрачным фоном, от 1200 px по длинной стороне. Он должен читаться даже в поле 64 × 38 мм и на выбранном фоне этикетки;": "- логотип: мөлдір фонды PNG, ұзын жағы бойынша 1200 px-ден бастап. Ол 64 × 38 мм өрісте де, заттаңбаның таңдалған фонында да оқылуы керек;", "- или вся этикетка: PNG 2500 × 500 px (5 : 1, 10 px на 1 мм). Рисуй только в зоне 1 (0–197 мм, это 0–1970 px) и выше полосы ALSU (0–44 мм, это 0–440 px). Правую часть оставь пустой: там встанет блок состава и QR;": "- немесе бүкіл заттаңба: PNG 2500 × 500 px (5 : 1, 1 мм-ге 10 px). Тек 1-аймақта (0–197 мм, яғни 0–1970 px) және ALSU жолағынан жоғары (0–44 мм, яғни 0–440 px) сызыңыз. Оң жағын бос қалдырыңыз: онда құрам блогы мен QR тұрады;", "Все 3 места заняты. Уберите логотип, чтобы поставить новый": "Барлық 3 орын бос емес. Жаңасын қою үшін логотипті алып тастаңыз", "Логотипы компаний (от 1 до 3)": "Компаниялардың логотиптері (1-ден 3-ке дейін)", "Шаблон этикетки ALSU": "ALSU заттаңба үлгісі", "10 px на 1 мм": "1 мм-ге 10 px", "Здравствуйте! Хочу расчёт ALSU": "Сәлем! ALSU есебін қалаймын", "Бутылку взяли в руки. Логотип перед глазами с первой секунды.": "Бөтелкені қолға алды. Логотип бірінші секундтан көз алдында.", "Бутылка стоит на столе: на паре, в офисе, на встрече.": "Бөтелке үстелде тұр: сабақта, кеңседе, кездесуде.", "Её носят с собой в университет, офис или спортзал.": "Оны университетке, кеңсеге немесе спортзалға өзімен бірге алып жүреді.", "Вода закончилась, а логотип был рядом всё это время.": "Су таусылды, ал логотип осы уақыттың бәрінде қасында болды.", "мл": "мл", "мин": "мин", "ч": "сағ", "показов в ленте": "таспадағы көрсетілім", "Своя этикетка, раздача со стенда или на ивенте по 250 ₸ за бутылку.": "Өз заттаңбаңыз, стендтен немесе ивентте бір бөтелке 250 ₸-ден тарату.", "Общая этикетка на две компании: по 126 000 ₸ с каждой.": "Екі компанияға ортақ заттаңба: әрқайсысынан 126 000 ₸.", "Общая этикетка на три компании: по 84 000 ₸ с каждой.": "Үш компанияға ортақ заттаңба: әрқайсысынан 84 000 ₸.", "Партия меньше 1 008 бутылок у другого поставщика: от 170 до 280 ₸ за бутылку.": "1 008 бөтелкеден аз партия басқа жеткізушіде: бір бөтелке 170–280 ₸.", "бутылок с вашим логотипом": "логотипіңіз бар бөтелке", "Рядом с людьми ≈ {h}, если бутылка рядом {m} мин.": "Адамдардың қасында ≈ {h}, егер бөтелке {m} мин қасында болса.", "≈ {h} внимания, если на показ уходит 1,7 секунды.": "Бір көрсетілімге 1,7 секунд кетсе, жалпы назар ≈ {h}.", "Наши бутылки": "Біздің бөтелкелер", "Все сертификаты на воду есть.": "Суға барлық сертификаттар бар.", "Что нужно": "Не қажет", "Выберите": "Таңдаңыз", "Пока не знаю": "Әзірге білмеймін", "Комментарий": "Түсініктеме", "Заполните имя, контакт и что нужно.": "Атыңызды, байланысыңызды және не қажет екенін толтырыңыз.", "Заявка откроется в WhatsApp ALSU с готовым текстом. Макет из конструктора добавится сам.": "Өтінім ALSU WhatsApp-ында дайын мәтінмен ашылады. Конструктордағы макет өзі қосылады.", "Артур Егизбаев, техническая часть": "Артур Егизбаев, техникалық бөлім", "Бутылки у нас разные: всё зависит от поставщика и объёма, 0,5 или 1 л. Обе бутылки есть в 3D-конструкторе наверху страницы.": "Бөтелкелеріміз әртүрлі: бәрі жеткізушіге және көлемге байланысты, 0,5 не 1 л. Екі бөтелке де беттің жоғарғы жағындағы 3D-конструкторда бар.", "Образец этикетки: слева место под ваш логотип, справа состав и QR-код.": "Заттаңба үлгісі: сол жақта логотипіңізге орын, оң жақта құрамы мен QR-код.", "Покрутить в 3D": "3D-де айналдыру", "Вид бутылки": "Бөтелке түрі", "1. 3–197 мм: логотипы компаний, поле 194 × 38 мм. Логотип печатаем не шире 75 мм, чтобы спереди бутылки его было видно целиком. При 3 компаниях каждый логотип до 64 × 38 мм.": "1. 3–197 мм: компаниялардың логотиптері, өрісі 194 × 38 мм. Логотипті 75 мм-ден кең етіп баспаймыз, сонда ол бөтелкенің алдынан толық көрінеді. 3 компания болса әр логотип 64 × 38 мм-ге дейін.", "Только 0,5 л. На фото этикетка ALCØR, внизу полоса ALSU.": "Тек 0,5 л. Фотода ALCØR заттаңбасы, төменгі жағында ALSU жолағы.", "VV Water бывает только 0,5 л": "VV Water тек 0,5 л болады"},
-en:{"ALSU Печать на воде": "ALSU Print on Water", "Язык сайта": "Site language", "ALSU, главная": "ALSU, home", "Заявка": "Request", "Цены": "Prices", "Кому подходит": "Who it's for", "Потяните бутылку, чтобы повернуть": "Drag the bottle to rotate", "Бутылка": "Bottle", "Этикетка": "Label", "Состав, мг/л": "Composition, mg/L", "Формат": "Format", "за бутылку": "per bottle", "Тираж": "Run size", "Итого": "Total", "Производство": "Production", "QR-код": "QR code", "Оставить заявку": "Send a request", "Имя": "Name", "Компания": "Company", "Телефон или почта": "Phone or email", "Скопировать заявку": "Copy request", "Копировать": "Copy", "О нас": "About", "0,5 л": "0.5 L", "1 л": "1 L", "ТОО «Ваш поставщик», г. Алматы": "Your Supplier LLP, Almaty", "Хранить при +2…+25 °C. Годен 12 месяцев": "Store at +2…+25 °C. Best within 12 months", "минерализация": "mineralization", "Свой цвет": "Custom color", "бутылок": "bottles", "Макет сброшен": "Mockup reset", "Файл скачивается": "Downloading the file", "Скачивание недоступно в этом окне": "Downloads aren't available in this window", "Файл сохранён": "File saved", "Развёртка этикетки": "Label layout", "Заявка ALSU": "ALSU request", "Выделите и скопируйте вручную": "Select and copy manually", "Скопировано": "Copied", "мм": "mm", "Реклама, которую берут в руки": "Advertising people hold in their hands", "Концепт · не официальный сайт ALSU": "Concept · not the official ALSU website", "Разделы сайта": "Site sections", "Как работаем": "How we work", "Контакты": "Contacts", "Бутылка ALSU 0,5 л в 3D. Потяните, чтобы повернуть": "ALSU 0.5 L bottle in 3D. Drag to rotate", "Показать сторону бутылки": "Show a side of the bottle", "Логотипы": "Logos", "Состав и QR": "Composition and QR", "3D не запустился в этом окне. Ниже — развёртка этикетки.": "3D did not start in this window. The flat label is shown below.", "Вращать": "Rotate", "Сколько компаний на этикетке": "How many companies on the label", "Есть свой дизайн?": "Have your own design?", "Загрузить готовую этикетку": "Upload a ready label", "Скачать шаблон": "Download template", "Готовая этикетка на бутылке. Состав и QR остаются на своём месте.": "Your label is on the bottle. Composition and QR stay in their place.", "Убрать": "Remove", "Фон этикетки": "Label background", "Белый": "White", "Голубой": "Light blue", "Синий ALSU": "ALSU blue", "Печатать QR-код на этикетке": "Print a QR code on the label", "Ссылка для QR-кода": "Link for the QR code", "Скачать макет PNG": "Download PNG mockup", "Сбросить": "Reset", "Шаг 1": "Step 1", "Шаг 2": "Step 2", "Шаг 3": "Step 3", "Шаг 4": "Step 4", "Концепт редизайна alsu.com.kz · не официальный сайт ALSU": "alsu.com.kz redesign concept · not the official ALSU website", "Не удалось скопировать": "Could not copy", "Нужна картинка: PNG, JPG или SVG": "Please choose an image: PNG, JPG or SVG", "Не удалось открыть файл": "Could not open the file", "Логотип на этикетке": "Logo is on the label", "Готовая этикетка на бутылке": "Your label is on the bottle", "компании": "company", "заказчика": "your brand", "ЛОГО": "LOGO", "Вода питьевая негазированная": "Still drinking water", "Производитель": "Producer", "Сканируйте QR-код": "Scan the QR code", "Название компании": "Company name", "Логотип": "Logo", "Убрать логотип": "Remove logo", "Компаний на этикетке": "Companies on the label", "Своя готовая этикетка, файл пришлю в этом чате": "My own ready label, I will send the file in this chat", "файлы пришлю в этом чате": "I will send the files in this chat", "без QR": "no QR", "Заявка скопирована": "Request copied", "Макет этикетки ALSU": "ALSU label mockup", "Состав, производитель и QR: место закреплено": "Composition, producer and QR: fixed place", "Отпустите, чтобы поставить логотип": "Drop to place the logo", "Логотип лучше в PNG с прозрачным фоном. Его можно перетащить на бутылку или вставить из буфера обмена.": "A PNG logo with a transparent background works best. You can drag it onto the bottle or paste it from the clipboard.", "Логотипа или макета ещё нет?": "No logo or design yet?", "Скопируйте задание и вставьте его в ChatGPT или другой ИИ. В нём размеры этикетки в миллиметрах и что где печатается. ИИ задаст вопросы о вашем бренде и поможет сделать логотип или всю этикетку в PNG, а вы загрузите её сюда.": "Copy the brief and paste it into ChatGPT or another AI. It contains the label sizes in millimetres and what goes where. The AI will ask about your brand and help you make a logo or a full label as a PNG, which you then upload here.", "Скопировать задание для ИИ": "Copy the brief for AI", "Показать текст": "Show text", "Скрыть текст": "Hide text", "Задание для ИИ": "Brief for AI", "Ты дизайнер этикеток. Помоги мне сделать дизайн рекламы для бутылки воды ALSU.": "You are a label designer. Help me design an ad for an ALSU water bottle.", "Как работаем:": "How we work:", "1. Сначала задай мне 5–7 коротких вопросов, по одному за раз: о компании и аудитории, о цветах и шрифтах бренда, есть ли уже логотип, какое нужно настроение, куда ведёт QR-код.": "1. First ask me 5–7 short questions, one at a time: about the company and audience, the brand colours and fonts, whether there is a logo already, the mood we want, and where the QR code should lead.", "2. Потом предложи 3 идеи, по два-три предложения каждая.": "2. Then suggest 3 ideas, two or three sentences each.", "3. Сделай ту, что я выберу: логотип или всю этикетку по размерам ниже.": "3. Make the one I choose: a logo or the full label to the sizes below.", "- цвета ALSU: синий #005CCA, голубой #1580F0, белый.": "- ALSU colours: blue #005CCA, light blue #1580F0, white.", "Зоны этикетки слева направо:": "Label zones from left to right:", "Мой выбор в конструкторе на сайте:": "My choices in the builder on the website:", "Что нужно на выходе:": "What I need in the end:", "- текст не мельче 2 мм по высоте, цвета контрастные, линии не тоньше 0,3 мм.": "- text at least 2 mm high, contrasting colours, no lines thinner than 0.3 mm.", "Если ты не умеешь рисовать картинки, дай подробное описание макета и готовый промпт для генератора изображений.": "If you cannot draw images, give a detailed description of the design and a ready prompt for an image generator.", "Готовый PNG я загружу в конструктор на сайте ALSU: логотип кнопкой «Логотип», всю этикетку кнопкой «Загрузить готовую этикетку».": "I will upload the finished PNG to the builder on the ALSU website: the logo with the “Logo” button, the full label with “Upload a ready label”.", "Отвечай на русском языке.": "Reply in English.", "Задание скопировано. Вставьте его в чат с ИИ": "Brief copied. Paste it into a chat with an AI", "Полоса ALSU": "ALSU stripe", "Таргет или ALSU": "Targeted ads or ALSU", "Мы превращаем обычную бутылку воды в рекламный носитель, который нельзя пролистать или закрыть блокировщиком. Бутылку и крышку не меняем: на этикетке ваш логотип или логотипы до трёх компаний.": "We turn an ordinary water bottle into an advertising medium that can't be scrolled past or shut off by an ad blocker. We don't change the bottle or the cap: the label carries your logo, or the logos of up to three companies.", "Живой QR-код": "Live QR code", "Наведите камеру телефона: откроется WhatsApp с готовым сообщением": "Point your phone camera: WhatsApp opens with a ready message", "Логотипы: от 1 до 3 компаний": "Logos: from 1 to 3 companies", "Бутылка, формат и тираж": "Bottle, format and run size", "Объём бутылки": "Bottle volume", "Прямая поставка": "Direct delivery", "Стенд или ивент": "Booth or event", "Меньше 1 008": "Fewer than 1 008", "Этикетка 50 × 250 мм. Внизу всегда полоса ALSU, а состав и производитель печатаются на каждой бутылке на закреплённом месте. 3D показывает бутылку 0,5 л.": "Label 50 × 250 mm. The ALSU strip is always at the bottom, and the contents and producer are printed on every bottle in a fixed spot. The 3D view shows a 0.5 L bottle.", "Цена за бутылку": "Price per bottle", "Цена зависит от объёма бутылки и от того, как вода попадёт к людям. Бутылку и крышку не красим, меняется только этикетка.": "The price depends on the bottle volume and on how the water reaches people. We don't paint the bottle or the cap; only the label changes.", "Привозим партию к вам: в офис, автосалон, фитнес-клуб или отель.": "We bring the batch to you: to your office, car dealership, fitness club or hotel.", "Раздача со стенда или поставка воды на мероприятие.": "Giveaway from a booth or water supply for an event.", "Общая этикетка": "Shared label", "с компании": "per company", "Этикетку делят три компании: 1 008 бутылок × 250 ₸ ÷ 3. Так даже небольшая компания получает заметный физический формат.": "Three companies share the label: 1 008 bottles × 250 ₸ ÷ 3. This way even a small company gets a noticeable physical format.", "Партии от 1 008 бутылок. Для партий меньше другой поставщик: от 170 до 280 ₸ за бутылку, цена зависит от тиража и адреса. Точную сумму считаем под вашу задачу.": "Batches start at 1 008 bottles. Smaller batches are made by another supplier: from 170 to 280 ₸ per bottle, depending on run size and address. We calculate the exact amount for your task.", "От макета до рук за 4 шага": "From mockup to hands in 4 steps", "Весь процесс берём на себя: макет, производство и доставку по Алматы.": "We take care of the whole process: mockup, production and delivery across Almaty.", "Заявка и расчёт": "Request and quote", "Обсуждаем задачу и считаем тираж под ваш бизнес.": "We discuss your task and calculate the run for your business.", "Макет этикетки": "Label mockup", "Этикетка 50 × 250 мм. Проектируем её как часть айдентики вашего бренда.": "Label 50 × 250 mm. We design it as part of your brand identity.", "14 дней после согласования макета.": "14 days after the mockup is approved.", "Доставка и отчёт": "Delivery and report", "Привозим по Алматы и присылаем фото и видео отгруженной партии.": "We deliver across Almaty and send photos and videos of the shipped batch.", "Фото и видео каждой партии": "Photos and videos of every batch", "Снимаем отгруженную партию вживую и присылаем вам.": "We film the shipped batch on site and send it to you.", "Сертификаты на воду": "Water certificates", "Офисы, автосалоны, фитнес-клубы, отели и деловые мероприятия.": "Offices, car dealerships, fitness clubs, hotels and business events.", "Сравнить с таргетом в Instagram": "Compare with Instagram targeting", "Таргет в Instagram или бутылки ALSU": "Instagram targeting or ALSU bottles", "Подвиньте бюджет и сравните, что получите за те же деньги.": "Move the budget and compare what you get for the same money.", "Рекламный бюджет": "Ad budget", "Быстрый выбор бюджета": "Quick budget choice", "Допущения расчёта": "Calculation assumptions", "Цена 1 000 показов в Instagram, ₸": "Instagram price per 1 000 impressions, ₸", "Ориентир. Подставьте цифру из своего рекламного кабинета: она зависит от аудитории и сезона.": "A rough guide. Enter the figure from your ad account: it depends on the audience and the season.", "Сколько минут бутылка рядом с человеком": "How many minutes the bottle stays near a person", "Ваше допущение: пока человек пьёт воду, бутылка у него в руках или на столе. Мы это время не измеряли.": "Your assumption: while a person drinks water, the bottle is in their hand or on their desk. We haven't measured this time.", "Instagram, таргет": "Instagram, targeted ads", "Внимание к рекламе, часов": "Attention to ads, hours", "1,7 секунды: столько в среднем человек смотрит на материал в мобильной ленте (исследование Facebook IQ, 2016). Бутылки ALSU посчитаны по ценам с этой страницы.": "1.7 seconds: that is how long a person looks at an item in a mobile feed on average (Facebook IQ study, 2016). ALSU bottles are calculated at the prices on this page.", "ALSU: корпоративная вода и физическая реклама в Алматы": "ALSU: corporate water and physical advertising in Almaty", "Мы превращаем обычную бутылку воды в рекламный носитель, который нельзя пролистать или закрыть блокировщиком.": "We turn an ordinary water bottle into an advertising medium that can't be scrolled past or shut off by an ad blocker.", "Зачем мы создали ALSU": "Why we created ALSU", "Цифровая реклама перегрета. Баннер в ленте пролистывают за полсекунды, а привлечение клиента дорожает с каждым годом.": "Digital advertising is overheated. A banner in a feed is scrolled past in half a second, and acquiring a customer gets more expensive every year.", "Бутылка воды работает иначе. Человек берёт её в руки, ставит на рабочий стол, носит с собой в университет, офис или спортзал. Ваш логотип не исчезает через секунду, а остаётся рядом с человеком всё время, пока он пьёт воду. Поэтому для нас это не просто реклама, а эмоциональный контакт с брендом.": "A water bottle works differently. A person picks it up, puts it on their desk, and carries it to university, the office or the gym. Your logo doesn't vanish after a second; it stays next to the person the whole time they drink water. That's why for us this is not just advertising but an emotional contact with the brand.", "Два формата работы": "Two ways to work", "Корпоративная вода под ключ.": "Corporate water, turnkey.", "Вода 0,5 л с вашей этикеткой для офисов, автосалонов, фитнес-клубов, отелей и деловых мероприятий. Весь процесс берём на себя: макет, производство и доставку по Алматы.": "0.5 L water with your label for offices, car dealerships, fitness clubs, hotels and business events. We take care of the whole process: mockup, production and delivery across Almaty.", "Реклама на общей этикетке.": "Advertising on a shared label.", "Несколько брендов размещаются на одной партии и делят стоимость тиража между собой. Так даже небольшая компания получает заметный физический формат. Вы платите за реальный контакт с людьми, а не за холодные показы в сети.": "Several brands share one batch and split the cost of the run between them. This way even a small company gets a noticeable physical format. You pay for real contact with people, not for cold impressions online.", "ALSU в фактах": "ALSU in facts", "Резиденты Narxoz Incubator и Technopark Narxoz.": "Residents of Narxoz Incubator and Technopark Narxoz.", "Проект развивается внутри предпринимательской экосистемы Нархоза.": "The project is growing inside the Narxoz entrepreneurial ecosystem.", "Уже работали с Technopark Narxoz и ALCOR.": "We have already worked with Technopark Narxoz and ALCOR.", "Партии от 1 008 бутылок.": "Batches from 1 008 bottles.", "Минимальный тираж формата 0,5 л. Подходит и для первого теста, и для регулярных поставок.": "The minimum run for the 0.5 L format. Suitable both for a first test and for regular deliveries.", "Производство за 14 дней": "Production in 14 days", "после согласования макета.": "after the mockup is approved.", "Этикетка 50×250 мм.": "Label 50×250 mm.", "Мы проектируем её как часть айдентики вашего бренда, а не как навязчивую листовку.": "We design it as part of your brand identity, not as an intrusive flyer.", "Фото- и видеоотчёт": "Photo and video report", "после каждого размещения.": "after every placement.", "Команда": "Team", "ДА": "DA", "Данила Афанасьев": "Danila Afanasyev", "сооснователь": "co-founder", "ТТ": "TT", "Таир Тажибаев": "Tair Tazhibayev", "АЕ": "AY", "Артур Егизбаев": "Artur Yegizbayev", "отвечает за техническую часть проекта": "responsible for the technical side of the project", "Мы работаем без лишней бюрократии: быстро согласуем дизайн, держим сроки и честно считаем экономику каждой партии.": "We work without excess bureaucracy: we approve designs quickly, keep deadlines and honestly calculate the economics of every batch.", "Нам доверяют": "They trust us", "Обсудим вашу партию": "Let's discuss your batch", "Расскажите о задаче, и мы подготовим расчёт тиража под ваш бизнес.": "Tell us about your task, and we will prepare a run quote for your business.", "Сколько бутылок, 0,5 или 1 л, куда привезти": "How many bottles, 0.5 or 1 L, where to deliver", "Наши контакты": "Our contacts", "Данила Афанасьев, сооснователь": "Danila Afanasyev, co-founder", "номер добавим": "number to be added", "Таир Тажибаев, сооснователь": "Tair Tazhibayev, co-founder", "Почта": "Email", "ссылку добавим": "link to be added", "Резиденты Narxoz Incubator · Партнёры Technopark Narxoz": "Residents of Narxoz Incubator · Partners of Technopark Narxoz", "по запросу": "on request", "меньше 1 008 бутылок": "fewer than 1 008 bottles", "по {s} ₸ с каждой из {n} компаний": "{s} ₸ from each of {n} companies", "ALSU · alsu.com.kz · @alsu_water · ауыз су · still water · негазированная вода ·": "ALSU · alsu.com.kz · @alsu_water · ауыз су · still water · негазированная вода ·", "за бутылку: малую партию делает другой поставщик, цена зависит от тиража и адреса": "per bottle: a small batch is made by another supplier, the price depends on run size and address", "малую партию 1 л считаем отдельно": "we quote a small 1 L batch separately", "Общая этикетка от 1 008 бутылок": "Shared label from 1 008 bottles", "Что такое ALSU: корпоративная вода и физическая реклама в Алматы. Вода с этикеткой компании для офисов, мероприятий и раздачи со стенда. Несколько брендов могут разделить одну этикетку.": "What ALSU is: corporate water and physical advertising in Almaty. Water with a company label for offices, events and booth giveaways. Several brands can share one label.", "Бутылка и этикетка:": "Bottle and label:", "- бутылка ALSU 0,5 или 1 л, прозрачная. Бутылку и крышку не красим, меняется только этикетка;": "- ALSU bottle 0.5 or 1 L, clear. We don't paint the bottle or the cap; only the label changes;", "- этикетка 250 × 50 мм (пропорция 5 : 1), опоясывает бутылку, отступ от краёв 3 мм;": "- label 250 × 50 mm (5 : 1 ratio), wraps around the bottle, 3 mm margin from the edges;", "- внизу по всей длине тёмная полоса ALSU высотой 6 мм (#0A2342) с адресом сайта и Instagram, её не закрываем;": "- at the bottom, along the full length, a dark ALSU strip 6 mm high (#0A2342) with the website address and Instagram; we don't cover it;", "2. 201–247 мм, место закреплено: «Вода питьевая негазированная», состав, производитель, срок годности, QR-код около 14 × 14 мм и объём. Сюда дизайн не заходит.": "2. 201–247 mm, fixed place: “Still drinking water”, contents, producer, shelf life, a QR code of about 14 × 14 mm and the volume. Design does not go here.", "- логотип: PNG с прозрачным фоном, от 1200 px по длинной стороне. Он должен читаться даже в поле 64 × 38 мм и на выбранном фоне этикетки;": "- logo: PNG with a transparent background, at least 1200 px on the long side. It must stay readable even in a 64 × 38 mm field and on the chosen label background;", "- или вся этикетка: PNG 2500 × 500 px (5 : 1, 10 px на 1 мм). Рисуй только в зоне 1 (0–197 мм, это 0–1970 px) и выше полосы ALSU (0–44 мм, это 0–440 px). Правую часть оставь пустой: там встанет блок состава и QR;": "- or the whole label: PNG 2500 × 500 px (5 : 1, 10 px per 1 mm). Draw only in zone 1 (0–197 mm, i.e. 0–1970 px) and above the ALSU strip (0–44 mm, i.e. 0–440 px). Leave the right part empty: the contents block and QR go there;", "Все 3 места заняты. Уберите логотип, чтобы поставить новый": "All 3 spots are taken. Remove a logo to add a new one", "Логотипы компаний (от 1 до 3)": "Company logos (1 to 3)", "Шаблон этикетки ALSU": "ALSU label template", "10 px на 1 мм": "10 px per 1 mm", "Здравствуйте! Хочу расчёт ALSU": "Hello! I'd like an ALSU quote", "Бутылку взяли в руки. Логотип перед глазами с первой секунды.": "The bottle is picked up. The logo is in front of their eyes from the first second.", "Бутылка стоит на столе: на паре, в офисе, на встрече.": "The bottle stands on the table: in class, at the office, in a meeting.", "Её носят с собой в университет, офис или спортзал.": "They carry it with them to university, the office or the gym.", "Вода закончилась, а логотип был рядом всё это время.": "The water is gone, and the logo was right there the whole time.", "мл": "ml", "мин": "min", "ч": "h", "показов в ленте": "feed impressions", "Своя этикетка, раздача со стенда или на ивенте по 250 ₸ за бутылку.": "Your own label, giveaway from a booth or at an event at 250 ₸ per bottle.", "Общая этикетка на две компании: по 126 000 ₸ с каждой.": "A shared label for two companies: 126 000 ₸ from each.", "Общая этикетка на три компании: по 84 000 ₸ с каждой.": "A shared label for three companies: 84 000 ₸ from each.", "Партия меньше 1 008 бутылок у другого поставщика: от 170 до 280 ₸ за бутылку.": "A batch under 1 008 bottles from another supplier: from 170 to 280 ₸ per bottle.", "бутылок с вашим логотипом": "bottles with your logo", "Рядом с людьми ≈ {h}, если бутылка рядом {m} мин.": "Near people ≈ {h}, if the bottle stays near them for {m} min.", "≈ {h} внимания, если на показ уходит 1,7 секунды.": "≈ {h} of attention, if one impression takes 1.7 seconds.", "Наши бутылки": "Our bottles", "Все сертификаты на воду есть.": "We hold all the certificates for the water.", "Что нужно": "What you need", "Выберите": "Choose one", "Пока не знаю": "Not sure yet", "Комментарий": "Comment", "Заполните имя, контакт и что нужно.": "Please fill in your name, contact and what you need.", "Заявка откроется в WhatsApp ALSU с готовым текстом. Макет из конструктора добавится сам.": "Your request opens in ALSU's WhatsApp with the text ready. The label design from the builder is added automatically.", "Артур Егизбаев, техническая часть": "Artur Yegizbayev, tech", "Бутылки у нас разные: всё зависит от поставщика и объёма, 0,5 или 1 л. Обе бутылки есть в 3D-конструкторе наверху страницы.": "Our bottles vary with the supplier and the size, 0.5 or 1 L. Both bottles are in the 3D builder at the top of the page.", "Образец этикетки: слева место под ваш логотип, справа состав и QR-код.": "Sample label: your logo goes on the left, the ingredients and QR code on the right.", "Покрутить в 3D": "Turn it in 3D", "Вид бутылки": "Bottle type", "1. 3–197 мм: логотипы компаний, поле 194 × 38 мм. Логотип печатаем не шире 75 мм, чтобы спереди бутылки его было видно целиком. При 3 компаниях каждый логотип до 64 × 38 мм.": "1. 3–197 mm: company logos, field 194 × 38 mm. We print each logo no wider than 75 mm so it shows in full from the front of the bottle. With 3 companies, each logo is up to 64 × 38 mm.", "Только 0,5 л. На фото этикетка ALCØR, внизу полоса ALSU.": "0.5 L only. Shown with the ALCØR label and the ALSU strip along the bottom.", "VV Water бывает только 0,5 л": "VV Water comes in 0.5 L only"}};
+var LANG='ru';
+var I18N={};
 function T(s){if(LANG==='ru'||s==null)return s;var d=I18N[LANG];return (d&&Object.prototype.hasOwnProperty.call(d,s))?d[s]:s}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 
@@ -650,14 +731,14 @@ var G=null,cv=$('#gl'),host=$('#stage'),rot=0,target=null,drag=null,lastUser=-1e
 
 /* ---------- helpers ---------- */
 var toastT=0;function toast(m){var t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(function(){t.hidden=true},2600)}
-function fmtN(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,' ')}
+function fmtN(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,' ')}
 /* prices from the ALSU team (07.12): from 1 008 bottles; smaller runs go to another supplier at 170–280 per bottle */
 var RATE={'05':{direct:220,stand:250},'1':{direct:250,stand:300}};
 function price(){var per=RATE[S.vol][S.fmt];return S.qty?{per:per,total:S.qty*per}:{small:true}}
-function totalText(p){return p.small?(S.vol==='05'?'170–280 ₸':T('по запросу')):fmtN(p.total)+' ₸'}
+function totalText(p){return p.small?(S.vol==='05'?'170–280 ₸':T('по запросу')):fmtN(p.total)+' ₸'}
 function fmtName(){return S.fmt==='direct'?'Прямая поставка':'Стенд или ивент'}
 function volName(){return S.vol==='1'?T('1 л'):T('0,5 л')}
-function qtyName(){return S.qty?fmtN(S.qty)+' '+T('бутылок'):T('меньше 1 008 бутылок')}
+function qtyName(){return S.qty?fmtN(S.qty)+' '+T('бутылок'):T('до 1 008 бутылок')}
 function shareText(p){return T('по {s} ₸ с каждой из {n} компаний').replace('{s}',fmtN(Math.round(p.total/S.n))).replace('{n}',S.n)}
 function names(){var a=[];for(var i=0;i<S.n;i++){var v=(S.names[i]||'').trim();if(v)a.push(v)}return a}
 function bgName(){var k=S.bg.toUpperCase();return BGN[k]?T(BGN[k]):k}
@@ -680,7 +761,7 @@ function readImg(file,max,cb){if(!file)return;if(!/^image\//.test(file.type)){to
     var url;try{url=c.toDataURL('image/png')}catch(e){url=fr.result}cb(url)};img.onerror=function(){toast(T('Не удалось открыть файл'))};img.src=fr.result};fr.readAsDataURL(file)}
 function setLogo(i,url,quiet){var img=new Image();img.onload=function(){LOGO[i]=img;LOGOSRC[i]=url;renderCo();paint();if(!quiet){save();toast(T('Логотип на этикетке'))}};img.src=url}
 function setArt(url,quiet){var img=new Image();img.onload=function(){ART=img;ARTSRC=url;artUI();paint();if(!quiet){save();toast(T('Готовая этикетка на бутылке'))}};img.src=url}
-function artUI(){$('#artOn').hidden=!ART}
+function artUI(){var o=$('#artOn');if(o)o.hidden=!ART}
 
 /* ---------- QR ---------- */
 var qrC={};
@@ -738,8 +819,7 @@ function paintLabel(){
   if(S.qr){c.fillStyle=sub;setF(c,'500',18,FB);lines(c,T('Сканируйте QR-код'),iw-qs-18,2).forEach(function(l,j){c.fillText(l,vx,top-30+j*20)})}
   c.restore();
 }
-var FLAT=$('#flat');
-function paint(){paintLabel();var f=FLAT.getContext('2d');f.clearRect(0,0,FLAT.width,FLAT.height);f.drawImage(LC,0,0,FLAT.width,FLAT.height);if(G){G.tex.needsUpdate=true;dirty=true;kick()}updWa()}
+function paint(){paintLabel();if(G){G.tex.needsUpdate=true;dirty=true;kick()}updWa()}
 /* typing and colour dragging redraw the label once per frame, not on every event */
 var pq=0;function paintSoon(){if(!pq)pq=requestAnimationFrame(function(){pq=0;paint()})}
 
@@ -757,7 +837,7 @@ function relief(th,y){var d=0;
 var PR=[[0,.03],[.2,0],[.36,.012],[.46,.065],[.495,.15],[.5,.24],[.5,.9],[.5,1.7],[.5,2.55],[.498,2.7],[.487,2.84],[.46,2.98],[.41,3.12],[.345,3.24],[.285,3.34],[.245,3.42],[.229,3.49],[.226,3.6]];
 function profile(sc,ymax,P){var cur=new THREE.CatmullRomCurve3((P||PR).map(function(p){return new THREE.Vector3(p[0],p[1],0)}),false,'centripetal');
   var pts=cur.getSpacedPoints(320).map(function(v){return new THREE.Vector2(Math.max(0,v.x*sc),v.y)});return ymax?pts.filter(function(p){return p.y<=ymax}):pts}
-/* VV Water: wider and shorter, round shoulders with soft panels, wavy rings under the label (from the ALCØR photo) */
+/* Бутылка 2: wider and shorter, round shoulders with soft panels, wavy rings under the label (from the ALCOR photo) */
 var PRV=[[0,.03],[.2,0],[.36,.015],[.46,.07],[.495,.16],[.5,.27],[.5,1],[.5,1.7],[.5,2.38],[.494,2.46],[.47,2.55],[.425,2.63],[.36,2.7],[.29,2.75],[.248,2.785],[.23,2.81],[.226,2.9]];
 function reliefV(th,y){var d=0;
   if(y>.26&&y<1.66){var f=sm(.26,.4,y)*sm(1.66,1.52,y),g=Math.cos(2*Math.PI*(y+.05*Math.sin(3*th)-.3)/.27);d-=.032*f*Math.pow(Math.max(0,g),3)}
@@ -872,22 +952,22 @@ function renderCo(){var h='';for(var i=0;i<S.n;i++){
   $('#coRows').innerHTML=h}
 function press(box,attr,val){$$('button',box).forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute(attr)===String(val)))})}
 function updTotal(){if(S.n>1&&!S.qty)S.qty=1008;if(S.bot==='vv')S.vol='05';var p=price();$('#qtyTxt').textContent=qtyName()+' · '+volName()+' · '+T(fmtName());$('#sum').textContent=totalText(p);
-  var pc=$('#perCo');if(p.small){pc.textContent=S.vol==='05'?T('за бутылку: малую партию делает другой поставщик, цена зависит от тиража и адреса'):T('малую партию 1 л считаем отдельно');pc.hidden=false}
+  var pc=$('#perCo');if(p.small){pc.textContent=S.vol==='05'?T('за бутылку: партию до 1 008 подберём из двух поставщиков, цена зависит от тиража и адреса'):T('малую партию 1 л считаем отдельно');pc.hidden=false}
   else if(S.n>1){pc.textContent=shareText(p);pc.hidden=false}else pc.hidden=true;
   press($('#segBot'),'data-bot',S.bot);press($('#segN'),'data-n',S.n);press($('#segVol'),'data-vol',S.vol);press($('#segFmt'),'data-f',S.fmt);press($('#segQty'),'data-q',S.qty);
   /* a shared label starts at 1 008 bottles */
-  var sq=$('#segQty [data-q="0"]');sq.disabled=S.n>1;sq.title=S.n>1?T('Общая этикетка от 1 008 бутылок'):'';var s1=$('#segVol [data-vol="1"]');s1.disabled=S.bot==='vv';s1.title=S.bot==='vv'?T('VV Water бывает только 0,5 л'):'';
+  var sq=$('#segQty [data-q="0"]');sq.disabled=S.n>1;sq.title=S.n>1?T('Общая этикетка от 1 008 бутылок'):'';var s1=$('#segVol [data-vol="1"]');s1.disabled=S.bot==='vv';s1.title=S.bot==='vv'?T('Бутылка 2 бывает только 0,5 л'):'';
   var known=!!BGN[S.bg.toUpperCase()];$$('#sw button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.bg.toUpperCase()===S.bg.toUpperCase()))});
   $('#swC').classList.toggle('on',!known);$('#swC').style.background=known?'':S.bg;$('#swName').textContent=bgName();
   $('#qrOn').checked=S.qr;$('#qrUrl').disabled=!S.qr;$('#spin').checked=S.spin;updWa()}
 function specLines(){var nm=names(),p=price(),lc=LOGO.slice(0,S.n).filter(Boolean).length,L=[T('Компаний на этикетке')+': '+S.n+(nm.length?' ('+nm.join(', ')+')':'')];
   if(ART)L.push(T('Своя готовая этикетка, файл пришлю в этом чате'));else if(lc)L.push(T('Логотипы')+': '+lc+', '+T('файлы пришлю в этом чате'));
-  L.push(T('Фон этикетки')+': '+bgName());L.push(T('QR-код')+': '+(S.qr?(S.qrUrl||'—'):T('без QR')));L.push(T('Бутылка')+': '+(S.bot==='vv'?'VV Water':'ALSU')+', '+volName());L.push(T('Формат')+': '+T(fmtName()));L.push(T('Тираж')+': '+qtyName());
+  L.push(T('Фон этикетки')+': '+bgName());L.push(T('QR-код')+': '+(S.qr?(S.qrUrl||'—'):T('без QR')));L.push((S.bot==='vv'?'Бутылка 2':'Бутылка 1')+', '+volName());L.push(T('Формат')+': '+T(fmtName()));L.push(T('Тираж')+': '+qtyName());
   L.push(T('Итого')+': '+totalText(p)+(p.small&&S.vol==='05'?' '+T('за бутылку'):'')+(S.n>1&&!p.small?' ('+shareText(p)+')':''));return L}
 function contactLines(){var L=[];[['#fName','Имя'],['#fTel','Телефон или почта'],['#fType','Что нужно'],['#fMsg','Комментарий']].forEach(function(f){var v=$(f[0]).value.trim();if(v)L.push(T(f[1])+': '+(f[0]==='#fType'?T(v):v))});return L}
 function leadText(withContact){var c=withContact?contactLines():[];return T('Заявка ALSU')+'\n'+specLines().join('\n')+(c.length?'\n\n'+c.join('\n'):'')}
 function waHref(withContact){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(leadText(withContact))}
-function updWa(){var h=waHref(false);$('#cfgWa').href=h;$('#hdrWa').href=h;$('#formWa').href=waHref(true);if(!$('#aiText').hidden)aiFill()}
+function updWa(){var h=waHref(false);$('#cfgWa').href=h;$('#hdrWa').href=h;$('#formWa').href=waHref(true)}
 
 $('#segN').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;S.n=+b.dataset.n;renderCo();updTotal();paint();save()});
 $('#segFmt').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;S.fmt=b.dataset.f;updTotal();save()});
@@ -899,9 +979,6 @@ $('#segQty').addEventListener('click',function(e){var b=e.target.closest('button
 $('#coRows').addEventListener('input',function(e){var t=e.target;if(t.matches('input[type=text]')){S.names[+t.dataset.i]=t.value.slice(0,40);paintSoon();save()}});
 $('#coRows').addEventListener('change',function(e){var t=e.target;if(t.matches('input[type=file]')){var i=+t.dataset.f;readImg(t.files[0],900,function(u){setLogo(i,u)});t.value=''}});
 $('#coRows').addEventListener('click',function(e){var b=e.target.closest('[data-del]');if(!b)return;var i=+b.dataset.del;LOGO[i]=null;LOGOSRC[i]='';renderCo();paint();save()});
-$('#artBtn').addEventListener('click',function(){$('#artFile').click()});
-$('#artFile').addEventListener('change',function(){readImg(this.files[0],2048,function(u){setArt(u)});this.value=''});
-$('#artDel').addEventListener('click',function(){ART=null;ARTSRC='';artUI();paint();save()});
 $('#sw').addEventListener('click',function(e){var b=e.target.closest('button[data-bg]');if(!b)return;S.bg=b.dataset.bg;updTotal();paint();save()});
 $('#bgPick').addEventListener('input',function(){if(/^#[0-9a-f]{6}$/i.test(this.value)){S.bg=this.value.toUpperCase();updTotal();paintSoon();save()}});
 $('#qrOn').addEventListener('change',function(){S.qr=this.checked;updTotal();paint();save()});
@@ -925,36 +1002,6 @@ $$('[data-copy]').forEach(function(b){b.addEventListener('click',function(){copy
 $('#resetBtn').addEventListener('click',function(){S=JSON.parse(JSON.stringify(DEF));setBot();LOGO=[null,null,null,null];LOGOSRC=['','','',''];ART=null;ARTSRC='';$('#qrUrl').value=S.qrUrl;
   artUI();renderCo();updTotal();paint();save();spinV=0;target=rot+adiff(sideAngle('logo'),rot);pressView('');kick();toast(T('Макет сброшен'))});
 
-/* ---------- AI design brief (approximate sizes, ALSU confirms exact ones) ---------- */
-function aiPrompt(){var L=[
-  T('Ты дизайнер этикеток. Помоги мне сделать дизайн рекламы для бутылки воды ALSU.'),'',
-  T('Что такое ALSU: корпоративная вода и физическая реклама в Алматы. Вода с этикеткой компании для офисов, мероприятий и раздачи со стенда. Несколько брендов могут разделить одну этикетку.'),'',
-  T('Как работаем:'),
-  T('1. Сначала задай мне 5–7 коротких вопросов, по одному за раз: о компании и аудитории, о цветах и шрифтах бренда, есть ли уже логотип, какое нужно настроение, куда ведёт QR-код.'),
-  T('2. Потом предложи 3 идеи, по два-три предложения каждая.'),
-  T('3. Сделай ту, что я выберу: логотип или всю этикетку по размерам ниже.'),'',
-  T('Бутылка и этикетка:'),
-  T('- бутылка ALSU 0,5 или 1 л, прозрачная. Бутылку и крышку не красим, меняется только этикетка;'),
-  T('- этикетка 250 × 50 мм (пропорция 5 : 1), опоясывает бутылку, отступ от краёв 3 мм;'),
-  T('- внизу по всей длине тёмная полоса ALSU высотой 6 мм (#0A2342) с адресом сайта и Instagram, её не закрываем;'),
-  T('- цвета ALSU: синий #005CCA, голубой #1580F0, белый.'),'',
-  T('Зоны этикетки слева направо:'),
-  T('1. 3–197 мм: логотипы компаний, поле 194 × 38 мм. Логотип печатаем не шире 75 мм, чтобы спереди бутылки его было видно целиком. При 3 компаниях каждый логотип до 64 × 38 мм.'),
-  T('2. 201–247 мм, место закреплено: «Вода питьевая негазированная», состав, производитель, срок годности, QR-код около 14 × 14 мм и объём. Сюда дизайн не заходит.'),'',
-  T('Мой выбор в конструкторе на сайте:')
-].concat(specLines().slice(0,-3).map(function(l){return '- '+l}),['',
-  T('Что нужно на выходе:'),
-  T('- логотип: PNG с прозрачным фоном, от 1200 px по длинной стороне. Он должен читаться даже в поле 64 × 38 мм и на выбранном фоне этикетки;'),
-  T('- или вся этикетка: PNG 2500 × 500 px (5 : 1, 10 px на 1 мм). Рисуй только в зоне 1 (0–197 мм, это 0–1970 px) и выше полосы ALSU (0–44 мм, это 0–440 px). Правую часть оставь пустой: там встанет блок состава и QR;'),
-  T('- текст не мельче 2 мм по высоте, цвета контрастные, линии не тоньше 0,3 мм.'),
-  T('Если ты не умеешь рисовать картинки, дай подробное описание макета и готовый промпт для генератора изображений.'),'',
-  T('Готовый PNG я загружу в конструктор на сайте ALSU: логотип кнопкой «Логотип», всю этикетку кнопкой «Загрузить готовую этикетку».'),
-  T('Отвечай на русском языке.')]);return L.join('\n')}
-function aiFill(){$('#aiText').value=aiPrompt()}
-function aiUI(){var open=!$('#aiText').hidden;$('#aiShow').textContent=open?T('Скрыть текст'):T('Показать текст');$('#aiShow').setAttribute('aria-expanded',String(open));if(open)aiFill()}
-function aiOpen(){$('#aiText').hidden=false;aiUI()}
-$('#aiCopy').addEventListener('click',function(){aiFill();copyText($('#aiText').value,T('Задание скопировано. Вставьте его в чат с ИИ'),function(){aiOpen();var t=$('#aiText');t.focus();t.select();toast(T('Выделите и скопируйте вручную'))})});
-$('#aiShow').addEventListener('click',function(){$('#aiText').hidden=!$('#aiText').hidden;aiUI()});
 
 /* ---------- logo by drag-and-drop or paste ---------- */
 function takeLogo(file){if(!file)return;var i=-1;for(var k=0;k<S.n;k++)if(!LOGO[k]){i=k;break}
@@ -970,29 +1017,6 @@ function hasFiles(e){var t=e.dataTransfer&&e.dataTransfer.types;return !!t&&Arra
 document.addEventListener('paste',function(e){var it=e.clipboardData&&e.clipboardData.items;if(!it)return;
   for(var k=0;k<it.length;k++){if(it[k].kind==='file'&&/^image\//.test(it[k].type)){e.preventDefault();takeLogo(it[k].getAsFile());return}}});
 
-/* ---------- PNG exports ---------- */
-function exportPng(){var W=1800,H=1000,c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d');
-  x.fillStyle='#fff';x.fillRect(0,0,W,H);var gr=x.createRadialGradient(400,480,20,400,500,520);gr.addColorStop(0,'#FFFFFF');gr.addColorStop(1,'#E2EDFA');x.fillStyle=gr;x.fillRect(0,0,800,H);
-  if(G&&!cv.hidden){G.grp.rotation.y=rot;G.r.render(G.sc,G.cam);var k=Math.min(720/cv.width,900/cv.height),w=cv.width*k,h=cv.height*k;x.drawImage(cv,400-w/2,500-h/2,w,h)}
-  x.fillStyle=INK;x.font='700 46px '+FH;x.fillText(T('Макет этикетки ALSU'),860,110);
-  x.drawImage(LC,860,150,880,176);x.strokeStyle='#D8E4F2';x.lineWidth=2;x.strokeRect(860,150,880,176);
-  x.fillStyle='#46607F';x.font='500 24px '+FB;var y=440;specLines().forEach(function(l){x.fillText(l,860,y);y+=40});
-  x.fillStyle=SKY;x.fillRect(0,H-26,W,26);x.fillStyle='#6F84A0';x.font='500 20px '+FB;x.fillText(T('Концепт редизайна alsu.com.kz · не официальный сайт ALSU'),860,H-50);
-  c.toBlob(function(b){if(b)saveFile('alsu-maket.png',b)},'image/png')}
-function exportTpl(){var mm=10,W=250*mm,H=50*mm,c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d'),sb=6*mm,top=H-sb;
-  x.fillStyle='#fff';x.fillRect(0,0,W,H);x.fillStyle=INK;x.fillRect(0,top,W,sb);
-  x.fillStyle='#fff';x.font='600 24px '+FB;x.textBaseline='middle';x.fillText(T('Полоса ALSU')+' 6 '+T('мм')+': ALSU · alsu.com.kz · @alsu_water',3*mm,top+sb/2);x.textBaseline='alphabetic';
-  x.setLineDash([8,8]);x.lineWidth=2;x.strokeStyle='#B9CBE2';x.strokeRect(3*mm,3*mm,W-6*mm,top-6*mm);
-  x.setLineDash([16,10]);x.lineWidth=3;
-  [[Z.logo,'Логотипы компаний (от 1 до 3)',BLUE],[Z.info,'Состав, производитель и QR: место закреплено','#6F84A0']].forEach(function(z,i){
-    var x0=W*z[0][0],w=W*(z[0][1]-z[0][0]),y0=3*mm,h=top-6*mm;x.strokeStyle=z[2];x.strokeRect(x0,y0,w,h);x.fillStyle=z[2];x.font='600 30px '+FB;
-    var L=lines(x,(i+1)+'. '+T(z[1]),w-44,3);L.push(Math.round(z[0][0]*250)+'–'+Math.round(z[0][1]*250)+' '+T('мм'));
-    L.forEach(function(l,j){x.fillText(l,x0+22,y0+h/2-(L.length-1)*20+j*40)})});
-  x.setLineDash([]);x.fillStyle='#46607F';x.font='500 20px '+FB;
-  x.fillText(T('Шаблон этикетки ALSU')+' · 250 × 50 '+T('мм')+' · 2500 × 500 px · '+T('10 px на 1 мм'),3*mm,22);
-  c.toBlob(function(b){if(b)saveFile('alsu-shablon-etiketki.png',b)},'image/png')}
-$('#pngBtn').addEventListener('click',exportPng);
-$('#tplBtn').addEventListener('click',exportTpl);
 
 /* ---------- menu: where am I ---------- */
 var links=$$('.nav a'),bar=$('#progBar'),curNav='';
@@ -1007,7 +1031,7 @@ var OLD={glavnaya:'etiketka',konstruktor:'etiketka',zayavka:'kontakty',otrasli:'
 var VIEWS={'sravnenie':1,'o-nas':1},curV='home';
 function viewOf(id){if(!id)return 'home';if(VIEWS[id])return id;var el=document.getElementById(id);if(!el)return null;var v=el.closest('.view');return v?v.getAttribute('data-view'):''}
 function showView(v){if(v===curV)return;curV=v;$$('.view').forEach(function(d){d.hidden=d.getAttribute('data-view')!==v});
-  if(v==='home'){vis=true;fit();dirty=true;kick()}else setCur(v);if(v==='sravnenie')calcUpd();onScroll()}
+  if(v==='home'){vis=true;fit();dirty=true;kick()}else setCur(v);onScroll()}
 function route(first,h){var id=(h||location.hash||'').replace('#','').split('/')[0];if(OLD[id])id=OLD[id];var v=viewOf(id);if(v===null)return;
   var sw=v&&v!==curV;if(v)showView(v);if(first&&!id)return;
   /* a new tab is a new page: jump there at once (reading the position lays it out); inside one tab glide */
@@ -1029,33 +1053,19 @@ function heroQR(){var c=$('#hqC'),a=$('#hq');if(!c||!window.qrcode)return;
   for(var r=0;r<n;r++)for(var k=0;k<n;k++)if(q.isDark(r,k)){var x0=Math.round(o+k*m),y0=Math.round(o+r*m);x.fillRect(x0,y0,Math.round(o+(k+1)*m)-x0,Math.round(o+(r+1)*m)-y0)}}
 
 /* ---------- the bottle on the side empties as you scroll: 500 ml at the top, 0 at the bottom ---------- */
-var SIPF=[[400,'Бутылку взяли в руки. Логотип перед глазами с первой секунды.'],[250,'Бутылка стоит на столе: на паре, в офисе, на встрече.'],
-  [50,'Её носят с собой в университет, офис или спортзал.'],[5,'Вода закончилась, а логотип был рядом всё это время.']];
-var sipW=$('#sipW'),sipMl=$('#sipMl'),sipF=$('#sipF'),sipSt=-1,sipT=0,sipQ=0;
+/* one short note per section, shown once when that section first comes on screen; works on every tab */
+var SIPF={'etiketka':'Бутылку и крышку не меняем. Меняется только этикетка.','butylki':'Две бутылки. Бутылка 2 бывает только 0,5 л.',
+  'ceny':'Цена зависит от объёма бутылки и от того, как вода попадёт к людям.','process':'Производство 14 дней после согласования макета.',
+  'sravnenie':'Бутылку берут в руки. Её не пролистать и не закрыть блокировщиком.','o-nas':'AL — от казахского «ал» (возьми), SU — вода.',
+  'kontakty':'Заявка уходит в WhatsApp с готовым текстом. Макет из конструктора добавится сам.'};
+var sipW=$('#sipW'),sipMl=$('#sipMl'),sipF=$('#sipF'),sipT=0,sipQ=0,sipSeen={};
 function sipUpd(){sipQ=0;var h=document.documentElement,m=h.scrollHeight-h.clientHeight,f=m>0?Math.min(1,Math.max(0,h.scrollTop/m)):0,ml=Math.round(100*(1-f))*5;
-  sipW.style.transform='translateY('+(90*(1-ml/500)).toFixed(1)+'px)';sipMl.textContent=ml+' '+T('мл');
-  var st=-1;for(var i=0;i<SIPF.length;i++)if(ml<=SIPF[i][0])st=i;
-  if(curV!=='home')st=-1;if(st!==sipSt){sipSt=st;clearTimeout(sipT);if(st>=0){sipF.textContent=T(SIPF[st][1]);sipF.classList.add('on');sipT=setTimeout(function(){sipF.classList.remove('on')},3800)}else sipF.classList.remove('on')}}
+  sipW.style.transform='translateY('+(90*(1-ml/500)).toFixed(1)+'px)';sipMl.textContent=ml+' '+T('мл')}
+function sipSay(id){if(sipSeen[id]||!SIPF[id])return;sipSeen[id]=1;sipF.textContent=T(SIPF[id]);sipF.classList.add('on');clearTimeout(sipT);sipT=setTimeout(function(){sipF.classList.remove('on')},4200)}
+if(window.IntersectionObserver){var sipIO=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)sipSay(e.target.id)})},{threshold:.25});
+  Object.keys(SIPF).forEach(function(id){var el=document.getElementById(id);if(el)sipIO.observe(el)})}
 addEventListener('resize',onScroll,{passive:true});
 
-/* ---------- target vs ALSU: the same budget, two outcomes; every assumption is visible and editable ---------- */
-function hrs(x){if(x<1)return Math.max(1,Math.round(x*60))+' '+T('мин');return (x<10?String(Math.round(x*10)/10).replace('.',','):fmtN(x))+' '+T('ч')}
-function calcUpd(){var b=+$('#bud').value||150000,cpm=Math.min(20000,Math.max(100,+$('#cpm').value||2500)),mins=Math.min(240,Math.max(1,+$('#mins').value||5));
-  $('#budOut').textContent=fmtN(b)+' ₸';press($('#budPre'),'data-b',b);
-  var imp=Math.round(b/cpm*1000),igH=imp*1.7/3600,lo,hi,note;
-  $('#igN').textContent=fmtN(imp);$('#igU').textContent=T('показов в ленте');$('#igT').textContent=T('≈ {h} внимания, если на показ уходит 1,7 секунды.').replace('{h}',hrs(igH));
-  if(b>=252000){lo=hi=Math.floor(b/250);note=T('Своя этикетка, раздача со стенда или на ивенте по 250 ₸ за бутылку.')}
-  else if(b>=126000){lo=hi=1008;note=T('Общая этикетка на две компании: по 126 000 ₸ с каждой.')}
-  else if(b>=84000){lo=hi=1008;note=T('Общая этикетка на три компании: по 84 000 ₸ с каждой.')}
-  else{lo=Math.floor(b/280);hi=Math.floor(b/170);note=T('Партия меньше 1 008 бутылок у другого поставщика: от 170 до 280 ₸ за бутылку.')}
-  var aL=lo*mins/60,aH=hi*mins/60,aT=lo===hi?hrs(aL):hrs(aL)+'–'+hrs(aH);
-  $('#alN').textContent=lo===hi?fmtN(lo):fmtN(lo)+'–'+fmtN(hi);$('#alU').textContent=T('бутылок с вашим логотипом');
-  $('#alT').textContent=note+' '+T('Рядом с людьми ≈ {h}, если бутылка рядом {m} мин.').replace('{h}',aT).replace('{m}',mins);
-  var mx=Math.max(igH,aH,1e-6);$('#barIg').style.width=(100*igH/mx).toFixed(1)+'%';$('#barAl').style.width=(100*aH/mx).toFixed(1)+'%';
-  $('#barIgT').textContent=hrs(igH);$('#barAlT').textContent=aT}
-$('#bud').addEventListener('input',calcUpd);
-$('#budPre').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;$('#bud').value=b.dataset.b;calcUpd()});
-$('#cpm').addEventListener('input',calcUpd);$('#mins').addEventListener('input',calcUpd);
 
 /* ---------- language ---------- */
 var TN=[],TA=[];
@@ -1064,8 +1074,14 @@ function i18nScan(){var cyr=/[А-Яа-яЁё]/,n,w=document.createTreeWalker(doc
   $$('[aria-label],[placeholder],[title]').forEach(function(el){['aria-label','placeholder','title'].forEach(function(a){var v=el.getAttribute(a);if(v&&cyr.test(v))TA.push([el,a,v])})})}
 function applyLang(){document.documentElement.lang=LANG;TN.forEach(function(x){x[0].nodeValue=LANG==='ru'?x[1]:x[2]+T(x[3])+x[4]});TA.forEach(function(x){x[0].setAttribute(x[1],T(x[2]))});
   $$('.lang button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.l===LANG))});try{document.title=T('ALSU Печать на воде')}catch(e){}}
-function setLang(l){if(l===LANG||(l!=='ru'&&!I18N[l]))return;LANG=l;try{localStorage.setItem('alsu-lang',l)}catch(e){}applyLang();renderCo();updTotal();paint();fit();aiUI();heroQR();calcUpd();if(sipSt>=0)sipF.textContent=T(SIPF[sipSt][1]);sipUpd()}
-$$('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+
+/* ---------- process steps: click a step, its number, text and icon show ---------- */
+var STB=$$('.stp-list button');STB.forEach(function(b){b.addEventListener('click',function(){var i=b.getAttribute('data-st');
+  STB.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});$$('.stp-pane').forEach(function(p){p.classList.toggle('on',p.getAttribute('data-sp')===i)})})});
+/* facts fade in as they scroll into view */
+var FRV=$$('.facts li');if(window.IntersectionObserver){FRV.forEach(function(li){li.classList.add('rv')});
+  var fIO=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');fIO.unobserve(e.target)}})},{threshold:.3});
+  FRV.forEach(function(li){fIO.observe(li)})}
 
 /* ---------- boot ---------- */
 try{var sv=JSON.parse(localStorage.getItem(KEY)||'null');if(sv&&typeof sv==='object'){Object.keys(DEF).forEach(function(k){if(k in sv&&typeof sv[k]===typeof DEF[k])S[k]=sv[k]});
@@ -1078,6 +1094,6 @@ $('#qrUrl').value=S.qrUrl;renderCo();updTotal();artUI();paint();onScroll();
 try{initGL()}catch(e){noGL()}
 if(!S.spin)pressView('logo');
 if(document.fonts&&document.fonts.load){Promise.all([document.fonts.load('700 40px Geologica','ALSU \u04d9\u0493\u049b'),document.fonts.load('500 20px "Golos Text"','\u0412\u043e\u0434\u0430 \u04d9\u0493\u049b'),document.fonts.load('400 18px "Golos Text"','\u0412\u043e\u0434\u0430 \u04d9\u0493\u049b'),document.fonts.load('700 20px "Golos Text"','\u0412\u043e\u0434\u0430 \u04d9\u0493\u049b')]).then(function(){paint();fit()},paint)}
-heroQR();calcUpd();route(true);addEventListener('popstate',function(){route(false)});
+heroQR();route(true);addEventListener('popstate',function(){route(false)});
 }
 </script>
